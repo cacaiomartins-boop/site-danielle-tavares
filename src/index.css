@@ -3,7 +3,20 @@
 @tailwind utilities;
 
 html {
-  scroll-padding-top: 5rem;
+  scroll-padding-top: 4rem;
+}
+
+/* No computador tudo (textos, espaços, botões, larguras) usa rem, então reduzir a base
+   encolhe o site inteiro na mesma proporção. No celular fica 100%. */
+@media (min-width: 768px) {
+  html {
+    font-size: 86%;
+  }
+}
+
+/* Antes do React montar, a abertura usa o fundo verde para não piscar branco */
+html[data-intro="on"] {
+  background: theme("colors.forest.800");
 }
 
 @media (prefers-reduced-motion: no-preference) {
@@ -23,10 +36,12 @@ body {
 
 @layer components {
   .container-x {
-    @apply mx-auto w-full max-w-6xl px-5 md:px-8;
+    /* No PC o conteúdo ocupa 84% da janela (máx. 74rem), deixando respiro nas laterais */
+    @apply mx-auto w-full px-5 md:w-[84%] md:max-w-[74rem] md:px-0;
   }
+  /* No computador cada seção ocupa a altura da tela (menos o menu) e o conteúdo fica centralizado */
   .section {
-    @apply py-16 md:py-24;
+    @apply relative overflow-hidden py-14 md:flex md:min-h-[min(calc(100dvh-4rem-1px),46rem)] md:items-center md:py-10;
   }
   .h2 {
     @apply text-balance font-serif text-3xl font-semibold leading-tight text-forest-800 md:text-5xl;
@@ -46,8 +61,106 @@ body {
   }
 }
 
+/* ---------- Abertura (rápida, ~2 s) ---------- */
+@keyframes rise {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+@keyframes draw {
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+@keyframes intro-out {
+  to {
+    transform: translateY(-100%);
+  }
+}
+
+.intro {
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.75rem;
+  background: theme("colors.forest.800");
+  color: theme("colors.sand.50");
+  cursor: pointer;
+  animation: intro-out 0.7s cubic-bezier(0.76, 0, 0.24, 1) 1.35s forwards;
+}
+.intro-line {
+  stroke-dasharray: 1;
+  stroke-dashoffset: 1;
+  animation: draw 0.9s ease-out 0.1s forwards;
+}
+.intro-name {
+  opacity: 0;
+  animation: rise 0.8s cubic-bezier(0.16, 1, 0.3, 1) 0.4s forwards;
+}
+.intro-sub {
+  opacity: 0;
+  animation: rise 0.8s cubic-bezier(0.16, 1, 0.3, 1) 0.6s forwards;
+}
+
+/* O topo só aparece junto com a saída da abertura */
+html[data-intro="on"] .rise {
+  animation: rise 0.8s cubic-bezier(0.16, 1, 0.3, 1) both;
+  animation-delay: calc(1.5s + var(--d, 0s));
+}
+
+/* Telas de computador baixas (ex.: notebook com a barra do navegador): aperta só os espaços, não os textos */
+@media (min-width: 768px) and (max-height: 720px) {
+  .section {
+    padding-block: 1rem;
+  }
+  .h2 {
+    font-size: 2.5rem;
+  }
+}
+
 @media (prefers-reduced-motion: reduce) {
   .btn {
     @apply transition-none active:scale-100;
+  }
+  /* Com "reduzir movimento" a abertura continua, mas só com fade, sem deslizar nem desenhar */
+  @keyframes fade-in {
+    from {
+      opacity: 0;
+    }
+    to {
+      opacity: 1;
+    }
+  }
+  @keyframes fade-out {
+    to {
+      opacity: 0;
+      visibility: hidden;
+    }
+  }
+  .intro {
+    animation: fade-out 0.5s ease 1.4s forwards;
+  }
+  .intro-line {
+    stroke-dashoffset: 0;
+    animation: fade-in 0.6s ease 0.1s both;
+  }
+  .intro-name {
+    animation: fade-in 0.6s ease 0.3s forwards;
+  }
+  .intro-sub {
+    animation: fade-in 0.6s ease 0.5s forwards;
+  }
+  html[data-intro="on"] .rise {
+    animation: fade-in 0.6s ease both;
+    animation-delay: calc(1.5s + var(--d, 0s));
   }
 }

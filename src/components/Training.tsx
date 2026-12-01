@@ -1,65 +1,76 @@
+import { useState } from "react";
 import { training, type TimelineItem } from "../data/clinic";
-import { PlusIcon } from "./Icons";
+import { Ornament, Wave } from "./Decor";
 
-function Timeline({ title, items }: { title: string; items: TimelineItem[] }) {
+function Items({ items }: { items: TimelineItem[] }) {
   return (
-    <div>
-      <h3 className="font-serif text-2xl font-semibold text-forest-800">{title}</h3>
-      <ul className="mt-5 space-y-5 border-l border-clay-400/50 pl-6">
-        {items.map((i) => (
-          <li key={i.title + (i.years ?? "")} className="relative leading-relaxed">
-            <span className="absolute -left-[1.78rem] top-2.5 h-2 w-2 rounded-full bg-clay-500" aria-hidden="true" />
-            {i.years && <p className="text-sm font-bold uppercase tracking-wide text-clay-600">{i.years}</p>}
-            <p className="text-base font-bold text-forest-800">{i.title}</p>
-            {i.where && <p className="text-base text-ink/75">{i.where}</p>}
-            {i.note && <p className="text-base text-ink/75">{i.note}</p>}
-          </li>
-        ))}
-      </ul>
-    </div>
+    <ul className="grid gap-x-10 gap-y-6 md:grid-cols-2 lg:grid-cols-3">
+      {items.map((i) => (
+        <li key={i.title + (i.years ?? "")} className="relative border-l-2 border-clay-400/50 pl-5 leading-relaxed">
+          {i.years && <p className="text-sm font-bold uppercase tracking-wide text-clay-600">{i.years}</p>}
+          <p className="text-base font-bold text-forest-800">{i.title}</p>
+          {i.where && <p className="text-base text-ink/75">{i.where}</p>}
+          {i.note && <p className="text-base text-ink/75">{i.note}</p>}
+        </li>
+      ))}
+    </ul>
   );
 }
 
 export default function Training() {
+  const [tab, setTab] = useState(0);
+
   return (
     <section id="formacao" className="section">
-      <div className="container-x">
+      <Wave className="-right-12 -top-6 h-[9.375rem] w-[32.5rem] rotate-180 text-forest-800/10" />
+
+      <div className="container-x relative">
         <h2 className="h2">{training.title}</h2>
-        <div className="mt-10 grid gap-12 md:grid-cols-2">
-          <Timeline title={training.educationTitle} items={training.education} />
-          <Timeline title={training.careerTitle} items={training.career} />
+        <Ornament className="mt-4" />
+
+        <div role="tablist" aria-label="Currículo" className="mt-6 flex flex-wrap gap-3">
+          {training.tabs.map((label, i) => (
+            <button
+              key={label}
+              type="button"
+              role="tab"
+              id={`aba-formacao-${i}`}
+              aria-selected={i === tab}
+              aria-controls="painel-formacao"
+              onClick={() => setTab(i)}
+              className={`${i === tab ? "btn-primary" : "btn-ghost"} !py-2.5`}
+            >
+              {label}
+            </button>
+          ))}
         </div>
 
-        <details className="group mt-12 border-y border-forest-800/15 py-5">
-          <summary className="flex min-h-11 cursor-pointer list-none items-center justify-between gap-4 font-serif text-xl font-semibold text-forest-800 [&::-webkit-details-marker]:hidden">
-            {training.moreTitle}
-            <PlusIcon
-              size={22}
-              className="shrink-0 text-clay-500 transition-transform duration-150 group-open:rotate-45 motion-reduce:transition-none"
-              aria-hidden="true"
-            />
-          </summary>
-          <div className="mt-6 grid gap-10 md:grid-cols-2">
-            <ul className="space-y-4">
-              {training.previous.map((p) => (
-                <li key={p.title + p.where} className="text-base leading-relaxed">
-                  <span className="font-bold text-forest-800">{p.title}</span>
-                  <span className="text-ink/75">
-                    , {p.where}
-                    {p.years ? ` (${p.years})` : ""}
-                  </span>
-                </li>
-              ))}
-            </ul>
-            <ul className="list-disc space-y-3 pl-5 marker:text-clay-500">
-              {training.other.map((o) => (
-                <li key={o} className="text-base leading-relaxed text-ink/80">
-                  {o}
-                </li>
-              ))}
-            </ul>
-          </div>
-        </details>
+        <div id="painel-formacao" role="tabpanel" aria-labelledby={`aba-formacao-${tab}`} className="mt-8">
+          {tab === 0 && <Items items={training.education} />}
+          {tab === 1 && <Items items={training.career} />}
+          {tab === 2 && (
+            <div className="grid gap-x-12 gap-y-6 md:grid-cols-2">
+              <ul className="space-y-3">
+                {training.previous.map((p) => (
+                  <li key={p.title + p.where} className="border-l-2 border-clay-400/50 pl-5 text-base leading-relaxed">
+                    <span className="font-bold text-forest-800">{p.title}</span>
+                    <span className="text-ink/75">
+                      , {p.where}
+                      {p.years ? ` (${p.years})` : ""}
+                    </span>
+                  </li>
+                ))}
+              </ul>
+              <ul className="list-disc space-y-3 pl-5 marker:text-clay-500">
+                {training.other.map((o) => (
+                  <li key={o} className="text-base leading-relaxed text-ink/80">
+                    {o}
+                  </li>
+                ))}
+              </ul>
+            </div>
+          )}
+        </div>
       </div>
     </section>
   );

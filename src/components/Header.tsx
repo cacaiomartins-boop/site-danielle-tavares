@@ -30,7 +30,7 @@ export default function Header() {
           aria-expanded={open}
           onClick={() => setOpen((v) => !v)}
         >
-          {open ? <CloseIcon size={22} /> : <MenuIcon size={22} />}
+          {open ? <CloseIcon size="1.375rem" /> : <MenuIcon size="1.375rem" />}
         </button>
       </div>
 

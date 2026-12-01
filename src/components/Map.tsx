@@ -1,5 +1,6 @@
 import { useState } from "react";
 import { mapEmbedUrl, mapOpenUrl, mapSection } from "../data/clinic";
+import { Arc, Ornament } from "./Decor";
 import { PinIcon } from "./Icons";
 
 export default function MapSection() {
@@ -8,9 +9,12 @@ export default function MapSection() {
 
   return (
     <section id="mapa" className="section bg-sand-100">
-      <div className="container-x grid items-center gap-10 md:grid-cols-[0.8fr_1.2fr] md:gap-14">
+      <Arc className="-left-10 -top-10 hidden h-[17.5rem] w-[17.5rem] rotate-180 text-clay-500/25 md:block" />
+
+      <div className="container-x relative grid items-center gap-10 md:grid-cols-[0.8fr_1.2fr] md:gap-14">
         <div>
           <h2 className="h2">{mapSection.title}</h2>
+          <Ornament className="mt-4" />
           <p className="lead mt-4">{mapSection.intro}</p>
 
           <div role="tablist" aria-label="Consultórios" className="mt-8 flex flex-wrap gap-3">
@@ -29,7 +33,7 @@ export default function MapSection() {
           </div>
 
           <p className="mt-6 flex items-start gap-3 text-base text-ink/80">
-            <PinIcon size={24} className="mt-0.5 shrink-0 text-clay-500" aria-hidden="true" />
+            <PinIcon size="1.5rem" className="mt-0.5 shrink-0 text-clay-500" aria-hidden="true" />
             {place.address}
           </p>
           <a
@@ -47,7 +51,7 @@ export default function MapSection() {
             key={place.query}
             title={`Mapa do consultório em ${place.name}`}
             src={mapEmbedUrl(place.query)}
-            className="block h-[360px] w-full md:h-[480px]"
+            className="block h-[22rem] w-full md:h-[26rem]"
             loading="lazy"
             referrerPolicy="no-referrer-when-downgrade"
             allowFullScreen

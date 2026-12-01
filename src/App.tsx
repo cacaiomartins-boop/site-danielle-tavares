@@ -11,10 +11,12 @@ import Cta from "./components/Cta";
 import MapSection from "./components/Map";
 import Footer from "./components/Footer";
 import WhatsAppFloat from "./components/WhatsAppFloat";
+import Intro from "./components/Intro";
 
 export default function App() {
   return (
     <>
+      <Intro />
       <Header />
       <main>
         <Hero />

@@ -29,8 +29,13 @@ export const nav = [
 ];
 
 export const hero = {
-  title: "Psicoterapia que escuta a mente e o corpo",
-  text: "Psicóloga e psicanalista no Leblon, em Copacabana e online. Quase 30 anos de clínica com crianças, adolescentes e adultos.",
+  name: "Danielle Tavares",
+  subtitle: "Psicoterapia, Psicanálise e Abordagem Somática",
+  tagline: "Um espaço para se escutar, se compreender e transformar.",
+  paragraphs: [
+    "Psicóloga e psicanalista, com quase 30 anos de experiência clínica. Atendimento presencial no Leblon e em Copacabana, no Rio de Janeiro, e também online.",
+    "Um trabalho voltado a adultos, adolescentes e crianças, integrando Psicanálise, abordagens corporais e Somatic Experiencing®.",
+  ],
   secondary: "Conhecer o trabalho",
 };
 
@@ -43,6 +48,9 @@ export const trust = [
 
 export const about = {
   title: "Sobre mim",
+  // Trecho do texto "Sobre mim" do currículo dela
+  quote: "Rigor clínico, aprofundamento teórico e respeito à singularidade de cada pessoa.",
+  quoteBy: "Danielle Tavares",
   paragraphs: [
     "Sou psicóloga, psicanalista e psicoterapeuta corporal, com quase 30 anos de clínica. Meu trabalho une a Psicanálise, a Análise Bioenergética, a Biossíntese e o Somatic Experiencing, com atenção à consciência corporal e à elaboração de experiências traumáticas.",
     "Atendo crianças, adolescentes e adultos, no Leblon, em Copacabana e online. Também supervisiono psicólogos e coordeno programas de formação, sempre com rigor clínico e respeito à singularidade de cada pessoa.",
@@ -147,6 +155,8 @@ export const training = {
   title: "Formação e atuação",
   educationTitle: "Formação e certificações",
   careerTitle: "Atuação profissional",
+  // Rótulos curtos das abas
+  tabs: ["Formação", "Atuação", "Experiências anteriores"],
   education: [
     {
       title: "Somatic Experiencing Practitioner (SEP)",
@@ -227,6 +237,7 @@ export const training = {
 
 export const faq = {
   title: "Perguntas frequentes",
+  intro: "As dúvidas mais comuns antes da primeira conversa.",
   items: [
     {
       q: "Como funciona a primeira conversa?",

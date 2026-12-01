@@ -9,7 +9,7 @@ export default function Trust() {
           const body = (
             <>
               <dt className="flex items-center gap-2 font-serif text-4xl font-semibold text-clay-500">
-                {t.href && <StarIcon size={26} weight="fill" aria-hidden="true" />}
+                {t.href && <StarIcon size="1.625rem" weight="fill" aria-hidden="true" />}
                 {t.value}
               </dt>
               <dd className="mt-1 text-base text-ink/70">{t.label}</dd>
