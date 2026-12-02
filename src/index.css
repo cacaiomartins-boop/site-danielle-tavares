@@ -3,8 +3,21 @@
 @tailwind utilities;
 
 :root {
-  /* Só tema claro: impede que o modo escuro do navegador do celular escureça o site */
-  color-scheme: only light;
+  /* Truque contra o "tema escuro para sites" forçado do celular: o site declara que "suporta" claro e escuro
+     (assim o navegador não escurece à força), mas TODAS as cores abaixo são explícitas e iguais nos dois modos. */
+  color-scheme: light dark;
+}
+html,
+body {
+  background-color: theme("colors.marfim");
+  color: theme("colors.petroleo");
+}
+@media (prefers-color-scheme: dark) {
+  html,
+  body {
+    background-color: theme("colors.marfim");
+    color: theme("colors.petroleo");
+  }
 }
 
 html {
