@@ -37,7 +37,7 @@ export default function MapSection() {
           <p className="mt-5 max-w-[48ch] text-base leading-relaxed text-petroleo">{mapSection.locate}</p>
 
           <p className="mt-4 flex items-start gap-3 text-base text-petroleo">
-            <PinIcon size="1.5rem" className="mt-0.5 shrink-0 text-champagne" aria-hidden="true" />
+            <PinIcon size="1.5rem" className="mt-0.5 shrink-0 text-petroleo" aria-hidden="true" />
             {place.address}
           </p>
           <a
@@ -52,7 +52,7 @@ export default function MapSection() {
           <p className="mt-5 font-serif text-xl font-medium italic text-petroleo">{mapSection.online}</p>
         </div>
 
-        <div className="overflow-hidden rounded-[1.5rem] bg-champagne">
+        <div className="overflow-hidden rounded-[1.5rem] bg-areia">
           <iframe
             key={place.query}
             title={`Mapa do consultório em ${place.name}`}

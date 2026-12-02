@@ -11,9 +11,9 @@ html {
   scroll-padding-top: 4rem;
 }
 
-/* Antes do React montar, a abertura usa o fundo petróleo para não piscar branco */
+/* Antes do React montar, a abertura usa o fundo marfim para não piscar branco */
 html[data-intro="on"] {
-  background: theme("colors.petroleo");
+  background: theme("colors.marfim");
 }
 
 /* No computador tudo (textos, espaços, botões, larguras) usa rem, então reduzir a base
@@ -71,7 +71,7 @@ body {
   }
 }
 
-/* ---------- Abertura (rápida, ~2,8 s) ---------- */
+/* ---------- Abertura (~3,4 s): duas folhas grandes se abrem para os lados e mostram o nome ---------- */
 @keyframes rise {
   from {
     opacity: 0;
@@ -97,7 +97,37 @@ body {
 }
 @keyframes intro-out {
   to {
-    transform: translateY(-100%);
+    opacity: 0;
+    visibility: hidden;
+  }
+}
+@keyframes leaf-in {
+  from {
+    transform: scale(0.6);
+    opacity: 0;
+  }
+  to {
+    transform: none;
+    opacity: 1;
+  }
+}
+@keyframes open-l {
+  to {
+    transform: rotate(-80deg) translateX(-6%);
+  }
+}
+@keyframes open-r {
+  to {
+    transform: rotate(80deg) translateX(6%);
+  }
+}
+@keyframes sway {
+  0%,
+  100% {
+    rotate: -1.2deg;
+  }
+  50% {
+    rotate: 1.2deg;
   }
 }
 
@@ -106,39 +136,46 @@ body {
   inset: 0;
   z-index: 100;
   display: flex;
-  flex-direction: column;
   align-items: center;
   justify-content: center;
-  gap: 0.85rem;
+  overflow: hidden;
   padding: 1.5rem;
-  text-align: center;
-  background: theme("colors.petroleo");
-  color: theme("colors.marfim");
+  background: theme("colors.marfim");
+  color: theme("colors.petroleo");
   cursor: pointer;
-  animation: intro-out 0.7s cubic-bezier(0.76, 0, 0.24, 1) 2.2s forwards;
+  animation: intro-out 0.6s ease 2.9s forwards;
+}
+/* Cada metade tem a base no meio, embaixo da tela, e gira em torno dela */
+.intro-leaf {
+  position: absolute;
+  bottom: -6dvh;
+  z-index: 2;
+  height: 140dvh;
+  aspect-ratio: 1 / 2;
+  pointer-events: none;
+}
+.intro-leaf-l {
+  right: calc(50% - 1px);
+  transform-origin: 100% 100%;
+  animation: open-l 1.3s cubic-bezier(0.65, 0, 0.25, 1) 1.2s forwards;
+}
+.intro-leaf-r {
+  left: calc(50% - 1px);
+  transform-origin: 0 100%;
+  animation: open-r 1.3s cubic-bezier(0.65, 0, 0.25, 1) 1.2s forwards;
+}
+.intro-leaf-svg {
+  display: block;
+  transform-origin: 50% 100%;
+  animation: leaf-in 0.9s cubic-bezier(0.2, 0.8, 0.3, 1) both;
 }
 .intro-line {
   stroke-dasharray: 1;
   stroke-dashoffset: 1;
-  animation: draw 1s ease-out 0.1s forwards;
+  animation: draw 1.1s ease-out 0.1s forwards;
 }
-.intro-plant path,
-.intro-plant ellipse {
-  stroke-dasharray: 1;
-  stroke-dashoffset: 1;
-  animation: draw 1.1s ease-out var(--pd, 0s) forwards;
-}
-.intro-plant {
-  transform-origin: 50% 100%;
-  animation: plant-in 1.8s cubic-bezier(0.16, 1, 0.3, 1) both;
-}
-@keyframes plant-in {
-  from {
-    transform: scale(0.94);
-  }
-  to {
-    transform: none;
-  }
+.intro-center .intro-line {
+  animation-delay: 1.6s;
 }
 .intro-name,
 .intro-sub,
@@ -147,26 +184,32 @@ body {
   animation: rise 0.8s cubic-bezier(0.16, 1, 0.3, 1) forwards;
 }
 .intro-name {
-  animation-delay: 0.45s;
+  animation-delay: 1.75s;
 }
 .intro-sub {
-  animation-delay: 0.7s;
+  animation-delay: 2s;
 }
 .intro-rule {
   width: 7rem;
   height: 1px;
   background: theme("colors.champagne");
   transform: scaleX(0);
-  animation: grow 0.7s ease-out 0.95s forwards;
+  animation: grow 0.7s ease-out 2.15s forwards;
 }
 .intro-tagline {
-  animation-delay: 1.2s;
+  animation-delay: 2.3s;
+}
+
+/* Desenhos de fundo balançam bem de leve */
+.sway {
+  transform-origin: 50% 100%;
+  animation: sway 9s ease-in-out infinite;
 }
 
 /* O topo só aparece junto com a saída da abertura */
 html[data-intro="on"] .rise {
   animation: rise 0.8s cubic-bezier(0.16, 1, 0.3, 1) both;
-  animation-delay: calc(2.3s + var(--d, 0s));
+  animation-delay: calc(2.9s + var(--d, 0s));
 }
 
 /* Telas de computador baixas (ex.: notebook com a barra do navegador): aperta só os espaços, não os textos */
@@ -183,7 +226,10 @@ html[data-intro="on"] .rise {
   .btn {
     @apply transition-none active:scale-100;
   }
-  /* Com "reduzir movimento" a abertura continua, mas só com fade, sem deslizar nem desenhar */
+  .sway {
+    animation: none;
+  }
+  /* Com "reduzir movimento" a abertura continua, mas só com fade: sem folhas se movendo */
   @keyframes fade-in {
     from {
       opacity: 0;
@@ -192,26 +238,18 @@ html[data-intro="on"] .rise {
       opacity: 1;
     }
   }
-  @keyframes fade-out {
-    to {
-      opacity: 0;
-      visibility: hidden;
-    }
-  }
   .intro {
-    animation: fade-out 0.5s ease 2.2s forwards;
+    animation: intro-out 0.5s ease 2.9s forwards;
   }
-  .intro-plant {
-    animation: fade-in 0.8s ease 0.2s both;
-  }
-  .intro-plant path,
-  .intro-plant ellipse {
-    stroke-dashoffset: 0;
-    animation: none;
+  .intro-leaf {
+    display: none;
   }
   .intro-line {
     stroke-dashoffset: 0;
     animation: fade-in 0.6s ease 0.1s both;
+  }
+  .intro-center .intro-line {
+    animation-delay: 1.6s;
   }
   .intro-name,
   .intro-sub,
@@ -221,10 +259,10 @@ html[data-intro="on"] .rise {
   }
   .intro-rule {
     transform: none;
-    animation: fade-in 0.6s ease 0.95s both;
+    animation: fade-in 0.6s ease 2.15s both;
   }
   html[data-intro="on"] .rise {
     animation: fade-in 0.6s ease both;
-    animation-delay: calc(2.3s + var(--d, 0s));
+    animation-delay: calc(2.9s + var(--d, 0s));
   }
 }

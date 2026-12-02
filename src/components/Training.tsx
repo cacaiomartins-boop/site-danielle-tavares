@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { training, type TimelineItem } from "../data/clinic";
-import { Ornament } from "./Decor";
+import { ArchLines, Ornament } from "./Decor";
 
 function Items({ items }: { items: TimelineItem[] }) {
   return (
@@ -21,11 +21,12 @@ export default function Training() {
   const [tab, setTab] = useState(0);
 
   return (
-    <section id="formacao" className="section">
+    <section id="formacao" className="section bg-areia">
+      <ArchLines rings={5} className="pointer-events-none absolute -right-12 -bottom-6 hidden h-[26rem] w-[19rem] text-marfim md:block" />
       <div className="container-x relative grid items-start gap-7 md:grid-cols-[0.85fr_1.15fr] md:gap-14">
         <div>
           <h2 className="h2 md:!text-[2.6rem]">{training.title}</h2>
-          <Ornament className="mt-4" />
+          <Ornament className="mt-4" tone="text-petroleo" />
           <div className="prose-d mt-5 !text-base">
             {training.intro.map((p) => (
               <p key={p}>{p}</p>

@@ -9,7 +9,8 @@ export default {
         marfim: "#FAF8F4",
         areia: "#E7DED2",
         salvia: "#87968B",
-        petroleo: "#24454A",
+        petroleo: "#3E6A70", // petróleo suave (texto, botões)
+        "petroleo-escuro": "#24454A", // só para texto sobre champagne (contraste)
         champagne: "#C2A47D",
       },
       fontFamily: {

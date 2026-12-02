@@ -1,14 +1,16 @@
 import { clinic, locations, whatsappUrl } from "../data/clinic";
 import { Ornament } from "./Decor";
+import { GHOST_MARFIM, Sprig } from "./Foliage";
 import { PinIcon, VideoIcon, WhatsAppIcon } from "./Icons";
 
 export default function Locations() {
   return (
-    <section id="atendimento" className="section bg-champagne">
+    <section id="atendimento" className="section">
+      <Sprig seed={6} palette={GHOST_MARFIM} stem="stroke-areia" className="-left-4 bottom-0 hidden h-[14rem] w-[9.4rem] md:block" />
       <div className="container-x relative grid items-start gap-8 md:grid-cols-[1.05fr_0.95fr] md:gap-14">
         <div>
           <h2 className="h2 md:!text-[2.6rem]">{locations.title}</h2>
-          <Ornament className="mt-4" tone="text-petroleo" />
+          <Ornament className="mt-4" tone="text-champagne" />
           <p className="lead mt-4">{locations.intro}</p>
 
           <ul className="mt-6 space-y-2">
