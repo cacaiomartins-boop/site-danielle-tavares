@@ -13,7 +13,7 @@ html {
 
 /* Antes do React montar, a abertura usa o fundo petróleo para não piscar branco */
 html[data-intro="on"] {
-  background: theme("colors.petroleo.DEFAULT");
+  background: theme("colors.petroleo");
 }
 
 /* No computador tudo (textos, espaços, botões, larguras) usa rem, então reduzir a base
@@ -31,11 +31,11 @@ html[data-intro="on"] {
 }
 
 body {
-  @apply bg-marfim font-sans text-base leading-relaxed text-ink antialiased;
+  @apply bg-marfim font-sans text-base leading-relaxed text-petroleo antialiased;
 }
 
 :focus-visible {
-  outline: 2px solid theme("colors.bronze.DEFAULT");
+  outline: 2px solid theme("colors.champagne");
   outline-offset: 3px;
 }
 
@@ -53,21 +53,21 @@ body {
     @apply text-balance font-serif text-3xl font-medium leading-tight text-petroleo md:text-5xl;
   }
   .lead {
-    @apply max-w-[62ch] text-lg leading-relaxed text-ink/75;
+    @apply max-w-[62ch] text-lg leading-relaxed text-petroleo;
   }
   /* Texto corrido longo (abordagens, etc.) */
   .prose-d {
-    @apply text-[1.02rem] leading-[1.7] text-ink/80 [&>p]:mb-3 [&>p:last-child]:mb-0;
+    @apply text-[1.02rem] leading-[1.7] text-petroleo [&>p]:mb-3 [&>p:last-child]:mb-0;
   }
   .btn {
     @apply inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-full px-7 py-3.5 text-base font-medium;
     @apply transition duration-150 ease-out active:scale-[0.98];
   }
   .btn-primary {
-    @apply btn bg-bordo text-marfim shadow-[0_10px_24px_-14px_rgba(109,46,60,0.7)] hover:bg-bordo-dark;
+    @apply btn bg-petroleo text-marfim hover:bg-champagne hover:text-petroleo;
   }
   .btn-ghost {
-    @apply btn border border-petroleo/30 text-petroleo hover:bg-petroleo hover:text-marfim;
+    @apply btn border border-salvia text-petroleo hover:bg-petroleo hover:text-marfim;
   }
 }
 
@@ -112,7 +112,7 @@ body {
   gap: 0.85rem;
   padding: 1.5rem;
   text-align: center;
-  background: theme("colors.petroleo.DEFAULT");
+  background: theme("colors.petroleo");
   color: theme("colors.marfim");
   cursor: pointer;
   animation: intro-out 0.7s cubic-bezier(0.76, 0, 0.24, 1) 2.2s forwards;

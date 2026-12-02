@@ -35,7 +35,7 @@ export default function Intro() {
         {intro.subtitle}
       </p>
       <span className="intro-rule mt-1" />
-      <p className="intro-tagline max-w-[34ch] font-serif text-lg italic leading-snug text-marfim/90 md:max-w-[44ch] md:text-2xl">
+      <p className="intro-tagline max-w-[34ch] font-serif text-lg italic leading-snug text-marfim md:max-w-[44ch] md:text-2xl">
         {intro.tagline}
       </p>
     </div>

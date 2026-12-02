@@ -7,10 +7,10 @@ function Items({ items }: { items: TimelineItem[] }) {
     <ul className="grid gap-x-8 gap-y-5 md:grid-cols-2">
       {items.map((i) => (
         <li key={i.title + (i.years ?? "")} className="border-l border-champagne pl-5 leading-relaxed">
-          {i.years && <p className="text-sm font-medium uppercase tracking-wide text-bronze-dark">{i.years}</p>}
+          {i.years && <p className="text-sm font-medium uppercase tracking-wide text-petroleo">{i.years}</p>}
           <p className="text-base font-medium text-petroleo">{i.title}</p>
-          {i.where && <p className="text-base text-ink/70">{i.where}</p>}
-          {i.note && <p className="text-base text-ink/70">{i.note}</p>}
+          {i.where && <p className="text-base text-petroleo">{i.where}</p>}
+          {i.note && <p className="text-base text-petroleo">{i.note}</p>}
         </li>
       ))}
     </ul>
@@ -45,7 +45,7 @@ export default function Training() {
                 className={`rounded-xl border px-4 py-3 text-left text-base font-medium leading-snug transition-colors duration-150 ${
                   i === tab
                     ? "border-petroleo bg-petroleo text-marfim"
-                    : "border-petroleo/20 text-petroleo hover:border-petroleo/50"
+                    : "border-salvia text-petroleo hover:border-salvia"
                 }`}
               >
                 {c.label}

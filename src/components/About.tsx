@@ -1,4 +1,4 @@
-import { about } from "../data/clinic";
+import { about, beyond } from "../data/clinic";
 import { Ornament } from "./Decor";
 
 export default function About() {
@@ -15,17 +15,14 @@ export default function About() {
           </div>
         </div>
 
-        {/* Frase do próprio currículo dela */}
-        <figure className="relative rounded-[1.5rem] bg-areia/60 px-8 py-9 md:px-10">
-          <span className="absolute -top-4 left-8 font-serif text-[4.5rem] leading-none text-champagne" aria-hidden="true">
+        {/* Destaque pedido por ela (último parágrafo do texto "Para além do sofrimento") */}
+        <figure className="relative rounded-[1.5rem] bg-petroleo px-8 py-9 text-marfim md:px-10">
+          <span className="block font-serif text-[4rem] leading-none text-champagne" aria-hidden="true">
             “
           </span>
-          <blockquote className="font-serif text-[1.9rem] font-medium italic leading-snug text-petroleo">
-            {about.quote}
+          <blockquote className="-mt-3 font-serif text-[1.7rem] font-medium italic leading-snug">
+            {beyond.highlight}
           </blockquote>
-          <figcaption className="mt-4 text-sm font-medium uppercase tracking-[0.16em] text-bronze-dark">
-            {about.quoteBy}
-          </figcaption>
         </figure>
       </div>
     </section>

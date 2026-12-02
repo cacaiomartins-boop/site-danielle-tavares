@@ -15,7 +15,7 @@ function Intro() {
           <p className="mt-4 font-serif text-2xl font-medium italic leading-snug text-champagne">{approach.subtitle}</p>
         </div>
         <div>
-          <div className="prose-d !text-marfim/80">
+          <div className="prose-d !text-areia">
             {approach.intro.map((p) => (
               <p key={p}>{p}</p>
             ))}
@@ -67,7 +67,7 @@ function Perspectives() {
 
 function Uniqueness() {
   return (
-    <section id="singularidade" className="section bg-areia/50">
+    <section id="singularidade" className="section bg-areia">
       <div className="container-x relative grid items-center gap-7 md:grid-cols-[0.85fr_1.15fr] md:gap-16">
         <div>
           <h2 className="h2">{uniqueness.title}</h2>
@@ -90,22 +90,11 @@ function Beyond() {
         <h2 className="h2 max-w-[24ch] md:!text-[2.6rem]">{beyond.title}</h2>
         <Ornament className="mt-4" />
 
-        <div className="mt-7 grid gap-7 md:mt-9 md:grid-cols-[1.35fr_0.65fr] md:gap-12">
-          <div className="prose-d md:columns-2 md:gap-x-10 [&>p]:break-inside-avoid-column">
-            {beyond.paragraphs.map((p) => (
-              <p key={p}>{p}</p>
-            ))}
-          </div>
-
-          {/* Último parágrafo em destaque, como ela pediu */}
-          <figure className="self-start rounded-[1.5rem] bg-petroleo px-7 py-8 text-marfim">
-            <span className="block font-serif text-[3.5rem] leading-none text-champagne" aria-hidden="true">
-              “
-            </span>
-            <blockquote className="-mt-2 font-serif text-[1.45rem] font-medium italic leading-snug">
-              {beyond.highlight}
-            </blockquote>
-          </figure>
+        <div className="prose-d mt-7 md:mt-9 md:columns-2 md:gap-x-12 [&>p]:break-inside-avoid-column">
+          {beyond.paragraphs.map((p) => (
+            <p key={p}>{p}</p>
+          ))}
+          <p className="font-serif text-[1.25rem] font-medium italic leading-snug">{beyond.highlight}</p>
         </div>
       </div>
     </section>

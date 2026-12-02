@@ -50,9 +50,6 @@ export const trust = [
 
 export const about = {
   title: "Sobre mim",
-  // Trecho do texto "Sobre mim" do currículo dela
-  quote: "Rigor clínico, aprofundamento teórico e respeito à singularidade de cada pessoa.",
-  quoteBy: "Danielle Tavares",
   paragraphs: [
     "Sou psicóloga, psicanalista e psicoterapeuta corporal, com quase 30 anos de clínica. Meu trabalho une a Psicanálise, a Análise Bioenergética, a Biossíntese e o Somatic Experiencing, com atenção à consciência corporal e à elaboração de experiências traumáticas.",
     "Atendo crianças, adolescentes e adultos, no Leblon, em Copacabana e online. Também supervisiono psicólogos e coordeno programas de formação, sempre com rigor clínico e respeito à singularidade de cada pessoa.",

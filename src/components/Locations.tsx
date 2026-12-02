@@ -4,20 +4,20 @@ import { PinIcon, VideoIcon, WhatsAppIcon } from "./Icons";
 
 export default function Locations() {
   return (
-    <section id="atendimento" className="section bg-areia/50">
+    <section id="atendimento" className="section bg-areia">
       <div className="container-x relative grid items-start gap-8 md:grid-cols-[1.05fr_0.95fr] md:gap-14">
         <div>
           <h2 className="h2 md:!text-[2.6rem]">{locations.title}</h2>
           <Ornament className="mt-4" />
           <p className="lead mt-4">{locations.intro}</p>
 
-          <ul className="mt-6 divide-y divide-petroleo/10 border-y border-petroleo/10">
+          <ul className="mt-6 divide-y divide-salvia border-y border-salvia">
             {locations.items.map((l) => (
               <li key={l.name} className="flex gap-4 py-3.5">
                 {l.map ? (
-                  <PinIcon size="1.5rem" className="mt-1 shrink-0 text-bronze" aria-hidden="true" />
+                  <PinIcon size="1.5rem" className="mt-1 shrink-0 text-champagne" aria-hidden="true" />
                 ) : (
-                  <VideoIcon size="1.5rem" className="mt-1 shrink-0 text-bronze" aria-hidden="true" />
+                  <VideoIcon size="1.5rem" className="mt-1 shrink-0 text-champagne" aria-hidden="true" />
                 )}
                 <div className="flex-1">
                   <div className="flex items-baseline justify-between gap-4">
@@ -27,14 +27,14 @@ export default function Locations() {
                         href={l.map}
                         target="_blank"
                         rel="noreferrer"
-                        className="shrink-0 text-base font-medium text-bronze-dark hover:underline"
+                        className="shrink-0 text-base font-medium text-petroleo hover:underline"
                       >
                         Ver no mapa
                       </a>
                     )}
                   </div>
-                  <p className="text-base text-ink/80">{l.address}</p>
-                  <p className="text-base text-ink/65">{l.detail}</p>
+                  <p className="text-base text-petroleo">{l.address}</p>
+                  <p className="text-base text-petroleo">{l.detail}</p>
                 </div>
               </li>
             ))}

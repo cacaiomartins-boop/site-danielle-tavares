@@ -26,7 +26,7 @@ export default function MapSection() {
                 className={`btn !py-2.5 ${
                   i === active
                     ? "bg-petroleo text-marfim"
-                    : "border border-petroleo/30 text-petroleo hover:bg-petroleo hover:text-marfim"
+                    : "border border-salvia text-petroleo hover:bg-petroleo hover:text-marfim"
                 }`}
               >
                 {p.name}
@@ -34,25 +34,25 @@ export default function MapSection() {
             ))}
           </div>
 
-          <p className="mt-5 max-w-[48ch] text-base leading-relaxed text-ink/75">{mapSection.locate}</p>
+          <p className="mt-5 max-w-[48ch] text-base leading-relaxed text-petroleo">{mapSection.locate}</p>
 
-          <p className="mt-4 flex items-start gap-3 text-base text-ink/80">
-            <PinIcon size="1.5rem" className="mt-0.5 shrink-0 text-bronze" aria-hidden="true" />
+          <p className="mt-4 flex items-start gap-3 text-base text-petroleo">
+            <PinIcon size="1.5rem" className="mt-0.5 shrink-0 text-champagne" aria-hidden="true" />
             {place.address}
           </p>
           <a
             href={mapOpenUrl(place.query)}
             target="_blank"
             rel="noreferrer"
-            className="mt-2 inline-block text-base font-medium text-bronze-dark hover:underline"
+            className="mt-2 inline-block text-base font-medium text-petroleo hover:underline"
           >
             Abrir no Google Maps
           </a>
 
-          <p className="mt-5 font-serif text-xl font-medium italic text-bronze-dark">{mapSection.online}</p>
+          <p className="mt-5 font-serif text-xl font-medium italic text-petroleo">{mapSection.online}</p>
         </div>
 
-        <div className="overflow-hidden rounded-[1.5rem] border border-petroleo/10 bg-areia">
+        <div className="overflow-hidden rounded-[1.5rem] border border-salvia bg-areia">
           <iframe
             key={place.query}
             title={`Mapa do consultório em ${place.name}`}

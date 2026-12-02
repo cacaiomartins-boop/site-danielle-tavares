@@ -12,13 +12,13 @@ export default function Cta() {
             {cta.title}
           </h2>
           <Ornament center className="mt-5" />
-          <div className="mx-auto mt-5 max-w-xl space-y-2 text-lg leading-relaxed text-marfim/80">
+          <div className="mx-auto mt-5 max-w-xl space-y-2 text-lg leading-relaxed text-areia">
             {cta.paragraphs.map((p) => (
               <p key={p}>{p}</p>
             ))}
           </div>
-          <p className="mx-auto mt-4 max-w-xl text-base leading-relaxed text-marfim/60">{cta.places}</p>
-          <a href={whatsappUrl()} target="_blank" rel="noreferrer" className="btn-primary mt-7 !bg-marfim !text-bordo hover:!bg-areia">
+          <p className="mx-auto mt-4 max-w-xl text-base leading-relaxed text-areia">{cta.places}</p>
+          <a href={whatsappUrl()} target="_blank" rel="noreferrer" className="btn-primary mt-7 !bg-marfim !text-petroleo hover:!bg-areia">
             <WhatsAppIcon size="1.375rem" /> {clinic.cta}
           </a>
         </div>
