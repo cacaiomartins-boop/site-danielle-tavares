@@ -1,29 +1,62 @@
-import { topics } from "../data/clinic";
-import { Branch, Ornament } from "./Decor";
+import { clinic, topics } from "../data/clinic";
+import { Ornament } from "./Decor";
 import { CheckIcon } from "./Icons";
+
+// Foto delicada de "expansão, movimento e vitalidade": enquanto não houver arquivo (clinic.images.vitality),
+// aparece um espaço reservado discreto.
+function VitalityPhoto() {
+  if (clinic.images.vitality) {
+    return (
+      <img
+        src={clinic.images.vitality}
+        alt=""
+        className="aspect-[4/3] w-full rounded-[1.5rem] object-cover"
+        loading="lazy"
+      />
+    );
+  }
+  return (
+    <div
+      className="relative flex aspect-[4/3] w-full items-center justify-center overflow-hidden rounded-[1.5rem] bg-gradient-to-br from-areia via-areia/70 to-salvia/40"
+      role="img"
+      aria-label="Espaço reservado para uma fotografia"
+    >
+      <svg viewBox="0 0 200 150" className="h-3/4 w-3/4 text-bronze/40" fill="none" stroke="currentColor" strokeWidth="1">
+        {[18, 34, 50, 66].map((r) => (
+          <circle key={r} cx="100" cy="82" r={r} />
+        ))}
+      </svg>
+      <span className="absolute bottom-3 right-4 text-xs uppercase tracking-[0.18em] text-ink/40">foto em breve</span>
+    </div>
+  );
+}
 
 export default function Topics() {
   return (
     <section className="section">
-      <Branch className="-bottom-10 -right-6 hidden h-[23.75rem] w-[15rem] rotate-6 text-clay-500/20 md:block" />
-
       <div className="container-x relative">
-        <h2 className="h2">{topics.title}</h2>
-        <Ornament className="mt-4" />
-        <p className="lead mt-4">{topics.intro}</p>
+        <div className="grid items-center gap-7 md:grid-cols-[1.25fr_0.75fr] md:gap-14">
+          <div>
+            <h2 className="h2">{topics.title}</h2>
+            <Ornament className="mt-4" />
+            <div className="prose-d mt-5 max-w-[62ch]">
+              {topics.intro.map((p) => (
+                <p key={p}>{p}</p>
+              ))}
+            </div>
+          </div>
+          <VitalityPhoto />
+        </div>
 
-        <ul className="mt-8 grid gap-x-10 gap-y-3 md:grid-cols-2 lg:grid-cols-3">
+        <p className="mt-7 text-lg font-medium text-petroleo md:mt-8">{topics.listLead}</p>
+        <ul className="mt-4 grid gap-x-12 gap-y-2.5 md:grid-cols-2">
           {topics.items.map((t) => (
-            <li key={t} className="flex gap-3 text-lg text-forest-800">
-              <CheckIcon size="1.375rem" className="mt-1 shrink-0 text-clay-500" aria-hidden="true" />
+            <li key={t} className="flex gap-3 text-base text-ink/85">
+              <CheckIcon size="1.2rem" className="mt-0.5 shrink-0 text-bronze" aria-hidden="true" />
               {t}
             </li>
           ))}
         </ul>
-
-        <p className="mt-8 max-w-[62ch] rounded-2xl bg-sand-100 p-5 text-base leading-relaxed text-ink/75">
-          {topics.note}
-        </p>
       </div>
     </section>
   );

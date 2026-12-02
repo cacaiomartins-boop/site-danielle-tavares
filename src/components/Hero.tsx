@@ -1,55 +1,51 @@
 import { clinic, hero, whatsappUrl } from "../data/clinic";
 import { WhatsAppIcon } from "./Icons";
-import { Branch, Rings } from "./Decor";
+import { Branch } from "./Decor";
 
 const delay = (s: number) => ({ "--d": `${s}s` }) as React.CSSProperties;
 
 export default function Hero() {
   return (
-    // A faixa de confiança (abaixo) ocupa ~8rem, então topo + faixa cabem juntos na primeira tela
+    // A faixa logo abaixo ocupa ~8rem, então topo + faixa cabem juntos na primeira tela
     <section id="topo" className="relative flex items-center overflow-hidden md:min-h-[min(calc(100dvh-12rem),38rem)]">
-      <Rings className="-right-28 -top-24 h-[32.5rem] w-[32.5rem] text-clay-500/20" />
-      <Branch className="-bottom-6 -left-8 hidden h-[18.75rem] w-[11.875rem] -rotate-6 text-forest-800/15 md:block" />
+      <Branch className="-bottom-6 -right-10 hidden h-[22rem] w-[14rem] rotate-6 text-champagne/25 md:block" />
 
-      <div className="container-x relative grid items-center gap-10 py-10 md:grid-cols-[1.15fr_0.85fr] md:gap-14 md:py-8">
+      <div className="container-x relative grid items-center gap-7 py-10 md:grid-cols-[1.25fr_0.75fr] md:gap-14 md:py-8">
         <div>
-          <h1 className="rise font-serif text-[2.6rem] font-semibold leading-[1.05] text-forest-800 md:text-6xl" style={delay(0)}>
-            {hero.name}
-          </h1>
-          <p className="rise mt-3 text-base font-bold uppercase tracking-[0.14em] text-clay-600" style={delay(0.08)}>
-            {hero.subtitle}
+          <p className="rise text-sm font-medium uppercase tracking-[0.22em] text-bronze-dark" style={delay(0)}>
+            {hero.label}
           </p>
-          <p
-            className="rise mt-6 max-w-[26ch] text-balance font-serif text-3xl font-medium italic leading-tight text-forest-800 md:text-4xl"
-            style={delay(0.16)}
+          <h1
+            className="rise mt-4 text-balance font-serif text-[2.3rem] font-medium leading-[1.1] text-petroleo md:text-[3.1rem]"
+            style={delay(0.08)}
           >
-            {hero.tagline}
+            {hero.titleStart}
+            <em className="font-medium italic text-bronze-dark">{hero.titleEm}</em>
+          </h1>
+          <p className="rise mt-6 max-w-[42ch] text-lg leading-relaxed text-ink/75 md:text-xl" style={delay(0.16)}>
+            {hero.text}
           </p>
-          <div className="rise mt-6 max-w-[52ch] space-y-3 text-lg leading-relaxed text-ink/75" style={delay(0.24)}>
-            {hero.paragraphs.map((p) => (
-              <p key={p}>{p}</p>
-            ))}
-          </div>
+          <p className="rise mt-3 max-w-[48ch] text-base leading-relaxed text-ink/60" style={delay(0.22)}>
+            {hero.places}
+          </p>
 
-          <div className="rise mt-8 flex flex-col gap-3 sm:flex-row" style={delay(0.32)}>
+          <div className="rise mt-7 md:mt-8" style={delay(0.3)}>
             <a href={whatsappUrl()} target="_blank" rel="noreferrer" className="btn-primary">
               <WhatsAppIcon size="1.375rem" /> {clinic.cta}
-            </a>
-            <a href="#sobre" className="btn-ghost">
-              {hero.secondary}
             </a>
           </div>
         </div>
 
-        <div className="rise relative mx-auto w-full max-w-xs md:max-w-[22rem] md:justify-self-center" style={delay(0.2)}>
+        {/* Foto provisória: ela vai enviar fotos profissionais. Troque o arquivo em public/img e o caminho em clinic.ts */}
+        <div className="rise relative mx-auto w-full max-w-xs md:max-w-[21rem] md:justify-self-center" style={delay(0.2)}>
           <div
-            className="absolute -right-3 top-4 h-full w-full rounded-[2.5rem] border border-clay-400/60"
+            className="absolute -right-3 top-4 h-full w-full rounded-[1.5rem] border border-champagne/70"
             aria-hidden="true"
           />
           <img
             src={clinic.images.portrait}
             alt={`${clinic.name}, ${clinic.title.toLowerCase()}`}
-            className="relative aspect-square w-full rounded-[2.5rem] object-cover shadow-xl"
+            className="relative aspect-square w-full rounded-[1.5rem] object-cover shadow-[0_18px_40px_-24px_rgba(36,69,74,0.55)]"
             width={672}
             height={672}
           />

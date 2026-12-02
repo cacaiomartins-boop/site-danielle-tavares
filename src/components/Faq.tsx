@@ -1,13 +1,11 @@
 import { clinic, faq, whatsappUrl } from "../data/clinic";
-import { Ornament, Rings } from "./Decor";
+import { Ornament } from "./Decor";
 import { PlusIcon, WhatsAppIcon } from "./Icons";
 
 export default function Faq() {
   return (
-    <section id="duvidas" className="section bg-sand-100">
-      <Rings className="-bottom-44 -left-40 h-[30rem] w-[30rem] text-clay-500/20" />
-
-      <div className="container-x relative grid gap-10 md:grid-cols-[0.75fr_1.25fr] md:gap-16">
+    <section id="duvidas" className="section bg-areia/50">
+      <div className="container-x relative grid gap-7 md:grid-cols-[0.75fr_1.25fr] md:gap-16">
         <div>
           <h2 className="h2">{faq.title}</h2>
           <Ornament className="mt-4" />
@@ -17,14 +15,14 @@ export default function Faq() {
           </a>
         </div>
 
-        <div className="divide-y divide-forest-800/15 border-y border-forest-800/15 self-start">
+        <div className="divide-y divide-petroleo/15 self-start border-y border-petroleo/15">
           {faq.items.map((f) => (
             <details key={f.q} className="group py-4">
-              <summary className="flex min-h-11 cursor-pointer list-none items-center justify-between gap-4 font-serif text-xl font-semibold text-forest-800 [&::-webkit-details-marker]:hidden">
+              <summary className="flex min-h-11 cursor-pointer list-none items-center justify-between gap-4 font-serif text-xl font-medium text-petroleo [&::-webkit-details-marker]:hidden">
                 {f.q}
                 <PlusIcon
                   size="1.375rem"
-                  className="shrink-0 text-clay-500 transition-transform duration-150 group-open:rotate-45 motion-reduce:transition-none"
+                  className="shrink-0 text-bronze transition-transform duration-150 group-open:rotate-45 motion-reduce:transition-none"
                   aria-hidden="true"
                 />
               </summary>

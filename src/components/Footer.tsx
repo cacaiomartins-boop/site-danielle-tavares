@@ -1,24 +1,40 @@
-import { clinic } from "../data/clinic";
+import { clinic, emergency } from "../data/clinic";
 
 export default function Footer() {
   return (
-    <footer className="border-t border-forest-800/10 py-10">
-      <div className="container-x flex flex-col gap-4 text-base text-ink/65 md:flex-row md:items-start md:justify-between">
-        <p>
-          <strong className="font-serif text-lg font-semibold text-forest-800">{clinic.name}</strong>
-          <br />
-          {clinic.title} · {clinic.crp}
-        </p>
-        <p>
-          Leblon · Copacabana · Online
-          <br />
-          WhatsApp {clinic.whatsappLabel}
-          <br />
-          <a href={`mailto:${clinic.email}`} className="underline underline-offset-4 hover:text-clay-600">
-            {clinic.email}
-          </a>
-        </p>
-        <p>© {new Date().getFullYear()} {clinic.name}</p>
+    <footer className="border-t border-champagne/40 bg-areia/40 py-9 md:py-10">
+      <div className="container-x grid gap-6 text-base text-ink/70 md:grid-cols-3 md:gap-10">
+        <div>
+          <p className="font-serif text-xl font-medium text-petroleo">{clinic.name}</p>
+          <p>
+            {clinic.title} · {clinic.crp}
+          </p>
+          <p className="mt-3">Leblon · Copacabana · Online</p>
+          <p>WhatsApp {clinic.whatsappLabel}</p>
+          <p>
+            <a href={`mailto:${clinic.email}`} className="underline underline-offset-4 hover:text-bronze-dark">
+              {clinic.email}
+            </a>
+          </p>
+        </div>
+
+        {/* Aviso de emergência: apoio emocional (CVV) separado de emergência médica (SAMU) */}
+        <div className="md:col-span-2">
+          <p className="font-medium text-petroleo">{emergency.title}</p>
+          <p className="mt-1">{emergency.emotional}</p>
+          <p>{emergency.urgent}</p>
+          <p className="mt-4 text-sm text-ink/60">
+            © {new Date().getFullYear()} {clinic.name} ·{" "}
+            <a
+              href={clinic.doctoralia}
+              target="_blank"
+              rel="noreferrer"
+              className="underline underline-offset-4 hover:text-bronze-dark"
+            >
+              Perfil no Doctoralia
+            </a>
+          </p>
+        </div>
       </div>
     </footer>
   );

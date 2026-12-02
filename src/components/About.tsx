@@ -1,16 +1,14 @@
 import { about } from "../data/clinic";
-import { Ornament, Wave } from "./Decor";
+import { Ornament } from "./Decor";
 
 export default function About() {
   return (
     <section id="sobre" className="section">
-      <Wave className="-bottom-4 -left-10 h-[9.375rem] w-[32.5rem] text-forest-800/10" />
-
-      <div className="container-x relative grid items-center gap-12 md:grid-cols-[1.1fr_0.9fr] md:gap-16">
+      <div className="container-x relative grid items-center gap-8 md:grid-cols-[1.1fr_0.9fr] md:gap-16">
         <div>
           <h2 className="h2">{about.title}</h2>
           <Ornament className="mt-4" />
-          <div className="mt-6 max-w-[62ch] space-y-5 text-lg leading-relaxed text-ink/80">
+          <div className="prose-d mt-6 max-w-[62ch] text-lg">
             {about.paragraphs.map((p) => (
               <p key={p}>{p}</p>
             ))}
@@ -18,14 +16,16 @@ export default function About() {
         </div>
 
         {/* Frase do próprio currículo dela */}
-        <figure className="relative rounded-[2rem] bg-sand-100 px-8 py-10 md:px-10">
-          <span className="absolute -top-5 left-8 font-serif text-[5rem] leading-none text-clay-500/70" aria-hidden="true">
+        <figure className="relative rounded-[1.5rem] bg-areia/60 px-8 py-9 md:px-10">
+          <span className="absolute -top-4 left-8 font-serif text-[4.5rem] leading-none text-champagne" aria-hidden="true">
             “
           </span>
-          <blockquote className="font-serif text-3xl font-medium italic leading-snug text-forest-800">
+          <blockquote className="font-serif text-[1.9rem] font-medium italic leading-snug text-petroleo">
             {about.quote}
           </blockquote>
-          <figcaption className="mt-5 text-sm font-bold uppercase tracking-[0.14em] text-clay-600">{about.quoteBy}</figcaption>
+          <figcaption className="mt-4 text-sm font-medium uppercase tracking-[0.16em] text-bronze-dark">
+            {about.quoteBy}
+          </figcaption>
         </figure>
       </div>
     </section>

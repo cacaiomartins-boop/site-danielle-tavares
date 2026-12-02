@@ -2,8 +2,18 @@
 @tailwind components;
 @tailwind utilities;
 
+:root {
+  /* Só tema claro: impede que o modo escuro do navegador do celular escureça o site */
+  color-scheme: only light;
+}
+
 html {
   scroll-padding-top: 4rem;
+}
+
+/* Antes do React montar, a abertura usa o fundo petróleo para não piscar branco */
+html[data-intro="on"] {
+  background: theme("colors.petroleo.DEFAULT");
 }
 
 /* No computador tudo (textos, espaços, botões, larguras) usa rem, então reduzir a base
@@ -14,11 +24,6 @@ html {
   }
 }
 
-/* Antes do React montar, a abertura usa o fundo verde para não piscar branco */
-html[data-intro="on"] {
-  background: theme("colors.forest.800");
-}
-
 @media (prefers-reduced-motion: no-preference) {
   html {
     scroll-behavior: smooth;
@@ -26,42 +31,47 @@ html[data-intro="on"] {
 }
 
 body {
-  @apply bg-sand-50 font-sans text-base leading-relaxed text-ink antialiased;
+  @apply bg-marfim font-sans text-base leading-relaxed text-ink antialiased;
 }
 
 :focus-visible {
-  outline: 2px solid theme("colors.clay.500");
+  outline: 2px solid theme("colors.bronze.DEFAULT");
   outline-offset: 3px;
 }
 
 @layer components {
+  /* No PC o conteúdo ocupa 84% da janela (máx. 74rem), deixando respiro nas laterais */
   .container-x {
-    /* No PC o conteúdo ocupa 84% da janela (máx. 74rem), deixando respiro nas laterais */
     @apply mx-auto w-full px-5 md:w-[84%] md:max-w-[74rem] md:px-0;
   }
-  /* No computador cada seção ocupa a altura da tela (menos o menu) e o conteúdo fica centralizado */
+  /* No computador cada seção ocupa a altura da tela (menos o menu) e o conteúdo fica centralizado.
+     No celular os blocos têm 30% menos distância (py-10 em vez de py-14). */
   .section {
-    @apply relative overflow-hidden py-14 md:flex md:min-h-[min(calc(100dvh-4rem-1px),46rem)] md:items-center md:py-10;
+    @apply relative overflow-hidden py-10 md:flex md:min-h-[min(calc(100dvh-4rem-1px),46rem)] md:items-center md:py-10;
   }
   .h2 {
-    @apply text-balance font-serif text-3xl font-semibold leading-tight text-forest-800 md:text-5xl;
+    @apply text-balance font-serif text-3xl font-medium leading-tight text-petroleo md:text-5xl;
   }
   .lead {
     @apply max-w-[62ch] text-lg leading-relaxed text-ink/75;
   }
+  /* Texto corrido longo (abordagens, etc.) */
+  .prose-d {
+    @apply text-[1.02rem] leading-[1.7] text-ink/80 [&>p]:mb-3 [&>p:last-child]:mb-0;
+  }
   .btn {
-    @apply inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-full px-7 py-3.5 text-base font-bold;
+    @apply inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-full px-7 py-3.5 text-base font-medium;
     @apply transition duration-150 ease-out active:scale-[0.98];
   }
   .btn-primary {
-    @apply btn bg-clay-500 text-white shadow-lg shadow-clay-500/25 hover:bg-clay-600;
+    @apply btn bg-bordo text-marfim shadow-[0_10px_24px_-14px_rgba(109,46,60,0.7)] hover:bg-bordo-dark;
   }
   .btn-ghost {
-    @apply btn border border-forest-800/25 text-forest-800 hover:bg-forest-800 hover:text-sand-50;
+    @apply btn border border-petroleo/30 text-petroleo hover:bg-petroleo hover:text-marfim;
   }
 }
 
-/* ---------- Abertura (rápida, ~2 s) ---------- */
+/* ---------- Abertura (rápida, ~2,8 s) ---------- */
 @keyframes rise {
   from {
     opacity: 0;
@@ -75,6 +85,14 @@ body {
 @keyframes draw {
   to {
     stroke-dashoffset: 0;
+  }
+}
+@keyframes grow {
+  from {
+    transform: scaleX(0);
+  }
+  to {
+    transform: scaleX(1);
   }
 }
 @keyframes intro-out {
@@ -91,30 +109,46 @@ body {
   flex-direction: column;
   align-items: center;
   justify-content: center;
-  gap: 0.75rem;
-  background: theme("colors.forest.800");
-  color: theme("colors.sand.50");
+  gap: 0.85rem;
+  padding: 1.5rem;
+  text-align: center;
+  background: theme("colors.petroleo.DEFAULT");
+  color: theme("colors.marfim");
   cursor: pointer;
-  animation: intro-out 0.7s cubic-bezier(0.76, 0, 0.24, 1) 1.35s forwards;
+  animation: intro-out 0.7s cubic-bezier(0.76, 0, 0.24, 1) 2.2s forwards;
 }
 .intro-line {
   stroke-dasharray: 1;
   stroke-dashoffset: 1;
-  animation: draw 0.9s ease-out 0.1s forwards;
+  animation: draw 1s ease-out 0.1s forwards;
+}
+.intro-name,
+.intro-sub,
+.intro-tagline {
+  opacity: 0;
+  animation: rise 0.8s cubic-bezier(0.16, 1, 0.3, 1) forwards;
 }
 .intro-name {
-  opacity: 0;
-  animation: rise 0.8s cubic-bezier(0.16, 1, 0.3, 1) 0.4s forwards;
+  animation-delay: 0.45s;
 }
 .intro-sub {
-  opacity: 0;
-  animation: rise 0.8s cubic-bezier(0.16, 1, 0.3, 1) 0.6s forwards;
+  animation-delay: 0.7s;
+}
+.intro-rule {
+  width: 7rem;
+  height: 1px;
+  background: theme("colors.champagne");
+  transform: scaleX(0);
+  animation: grow 0.7s ease-out 0.95s forwards;
+}
+.intro-tagline {
+  animation-delay: 1.2s;
 }
 
 /* O topo só aparece junto com a saída da abertura */
 html[data-intro="on"] .rise {
   animation: rise 0.8s cubic-bezier(0.16, 1, 0.3, 1) both;
-  animation-delay: calc(1.5s + var(--d, 0s));
+  animation-delay: calc(2.3s + var(--d, 0s));
 }
 
 /* Telas de computador baixas (ex.: notebook com a barra do navegador): aperta só os espaços, não os textos */
@@ -147,20 +181,24 @@ html[data-intro="on"] .rise {
     }
   }
   .intro {
-    animation: fade-out 0.5s ease 1.4s forwards;
+    animation: fade-out 0.5s ease 2.2s forwards;
   }
   .intro-line {
     stroke-dashoffset: 0;
     animation: fade-in 0.6s ease 0.1s both;
   }
-  .intro-name {
-    animation: fade-in 0.6s ease 0.3s forwards;
+  .intro-name,
+  .intro-sub,
+  .intro-tagline {
+    animation-name: fade-in;
+    animation-duration: 0.6s;
   }
-  .intro-sub {
-    animation: fade-in 0.6s ease 0.5s forwards;
+  .intro-rule {
+    transform: none;
+    animation: fade-in 0.6s ease 0.95s both;
   }
   html[data-intro="on"] .rise {
     animation: fade-in 0.6s ease both;
-    animation-delay: calc(1.5s + var(--d, 0s));
+    animation-delay: calc(2.3s + var(--d, 0s));
   }
 }

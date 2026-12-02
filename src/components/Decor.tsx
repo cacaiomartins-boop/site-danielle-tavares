@@ -1,5 +1,5 @@
-// Desenhos de traço fino usados atrás das seções. Todos usam a cor do texto (currentColor),
-// então a cor e a transparência vêm das classes (ex.: text-clay-500/25).
+// Poucos elementos decorativos, a pedido da Danielle: a marca (galho) e um enfeite discreto abaixo dos títulos.
+// Os desenhos usam a cor do texto (currentColor); a cor e a transparência vêm das classes.
 const line = {
   fill: "none",
   stroke: "currentColor",
@@ -21,7 +21,7 @@ const leaves = [
   { x: 104, y: 46, a: 215, s: 0.6 },
 ];
 
-/** Galho com folhas */
+/** Galho com folhas (bem discreto, no fundo) */
 export function Branch({ className = "" }: P) {
   return (
     <svg viewBox="0 0 200 320" className={`pointer-events-none absolute ${className}`} aria-hidden="true">
@@ -36,36 +36,17 @@ export function Branch({ className = "" }: P) {
   );
 }
 
-/** Círculos concêntricos, como ondas na água */
-export function Rings({ className = "" }: P) {
+/** Marca da Danielle: galho fino com folhas. `draw` faz as linhas se desenharem (abertura). */
+export function LeafMark({ className = "", draw = false }: P & { draw?: boolean }) {
+  const cls = draw ? "intro-line" : undefined;
+  const common = { pathLength: 1, className: cls, ...line, strokeWidth: 1.5 };
   return (
-    <svg viewBox="0 0 400 400" className={`pointer-events-none absolute ${className}`} aria-hidden="true">
-      {[36, 72, 108, 144, 180].map((r) => (
-        <circle key={r} cx="200" cy="200" r={r} {...line} />
-      ))}
-      <circle cx="200" cy="200" r="196" {...line} strokeWidth={3} strokeDasharray="0.1 12" />
-    </svg>
-  );
-}
-
-/** Linhas onduladas, como a respiração */
-export function Wave({ className = "" }: P) {
-  return (
-    <svg viewBox="0 0 400 120" className={`pointer-events-none absolute ${className}`} aria-hidden="true">
-      <path d="M0 30 C 50 0, 100 60, 150 30 S 250 0, 300 30 S 380 60, 400 38" {...line} />
-      <path d="M0 58 C 50 28, 100 88, 150 58 S 250 28, 300 58 S 380 88, 400 66" {...line} />
-      <path d="M0 86 C 50 56, 100 116, 150 86 S 250 56, 300 86 S 380 116, 400 94" {...line} />
-    </svg>
-  );
-}
-
-/** Arco pontilhado com um círculo pequeno */
-export function Arc({ className = "" }: P) {
-  return (
-    <svg viewBox="0 0 300 300" className={`pointer-events-none absolute ${className}`} aria-hidden="true">
-      <path d="M20 280 A 260 260 0 0 1 280 20" {...line} strokeWidth={3} strokeDasharray="0.1 11" />
-      <path d="M60 280 A 220 220 0 0 1 280 60" {...line} />
-      <circle cx="280" cy="20" r="6" {...line} />
+    <svg viewBox="0 0 60 86" className={className} aria-hidden="true">
+      <path d="M30 84 C 30 64, 31 40, 30 14" {...common} />
+      <path d="M30 14 C 26 9, 26 4, 30 1 C 34 4, 34 9, 30 14 Z" {...common} />
+      <path d="M30 64 C 38 56, 49 57, 55 49 C 46 44, 35 48, 30 64 Z" {...common} />
+      <path d="M30 48 C 22 41, 11 42, 5 34 C 14 29, 25 33, 30 48 Z" {...common} />
+      <path d="M30 32 C 37 25, 46 25, 51 18 C 43 14, 34 18, 30 32 Z" {...common} />
     </svg>
   );
 }
@@ -77,7 +58,7 @@ export function Ornament({ className = "", center = false }: P & { center?: bool
       viewBox="0 0 72 12"
       width="72"
       height="12"
-      className={`text-clay-500 ${center ? "mx-auto" : ""} ${className}`}
+      className={`text-champagne ${center ? "mx-auto" : ""} ${className}`}
       aria-hidden="true"
     >
       <path d="M0 6 H28" {...line} />

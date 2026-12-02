@@ -1,3 +1,4 @@
+import { IconContext } from "@phosphor-icons/react";
 import Header from "./components/Header";
 import Hero from "./components/Hero";
 import Trust from "./components/Trust";
@@ -15,7 +16,8 @@ import Intro from "./components/Intro";
 
 export default function App() {
   return (
-    <>
+    // Ícones delicados (traço fino), como ela pediu
+    <IconContext.Provider value={{ weight: "light" }}>
       <Intro />
       <Header />
       <main>
@@ -32,6 +34,6 @@ export default function App() {
       </main>
       <Footer />
       <WhatsAppFloat />
-    </>
+    </IconContext.Provider>
   );
 }

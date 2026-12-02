@@ -1,7 +1,9 @@
 import { useEffect, useState } from "react";
-import { clinic } from "../data/clinic";
+import { clinic, intro } from "../data/clinic";
+import { LeafMark } from "./Decor";
 
-// Abertura curta: o galho se desenha, o nome aparece e a cortina sobe. Clique para pular.
+// Abertura no estilo do cartão com o logotipo: o galho se desenha, o nome e a frase aparecem e a cortina sobe.
+// Dura ~2,8 s e toca a cada carregamento. Clique para pular.
 export default function Intro() {
   const [on, setOn] = useState(() => document.documentElement.dataset.intro === "on");
 
@@ -12,7 +14,7 @@ export default function Intro() {
 
   useEffect(() => {
     if (!on) return;
-    const t = window.setTimeout(finish, 2600);
+    const t = window.setTimeout(finish, 3400);
     return () => window.clearTimeout(t);
   }, [on]);
 
@@ -27,14 +29,15 @@ export default function Intro() {
         if (e.animationName === "intro-out" || e.animationName === "fade-out") finish();
       }}
     >
-      <svg viewBox="0 0 60 84" width="52" height="73" className="text-clay-400" fill="none" stroke="currentColor" strokeWidth="1.4" strokeLinecap="round">
-        <path className="intro-line" pathLength={1} d="M30 80 C 28 58, 33 36, 30 6" />
-        <path className="intro-line" pathLength={1} d="M30 62 C 40 56, 50 58, 55 50 C 46 46, 36 50, 30 62 Z" />
-        <path className="intro-line" pathLength={1} d="M30 44 C 20 38, 10 40, 5 32 C 14 28, 24 32, 30 44 Z" />
-        <path className="intro-line" pathLength={1} d="M31 26 C 40 21, 48 22, 52 15 C 44 12, 35 15, 31 26 Z" />
-      </svg>
-      <p className="intro-name font-serif text-4xl font-semibold md:text-5xl">{clinic.shortName}</p>
-      <p className="intro-sub text-sm font-bold uppercase tracking-[0.2em] text-clay-400">{clinic.title}</p>
+      <LeafMark draw className="h-20 w-14 text-champagne" />
+      <p className="intro-name font-serif text-4xl font-medium md:text-6xl">{clinic.shortName}</p>
+      <p className="intro-sub max-w-[32ch] text-xs font-medium uppercase tracking-[0.28em] text-champagne md:max-w-none md:text-sm">
+        {intro.subtitle}
+      </p>
+      <span className="intro-rule mt-1" />
+      <p className="intro-tagline max-w-[34ch] font-serif text-lg italic leading-snug text-marfim/90 md:max-w-[44ch] md:text-2xl">
+        {intro.tagline}
+      </p>
     </div>
   );
 }
