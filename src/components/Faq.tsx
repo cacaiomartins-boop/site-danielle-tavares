@@ -15,9 +15,9 @@ export default function Faq() {
           </a>
         </div>
 
-        <div className="divide-y divide-salvia self-start border-y border-salvia">
+        <div className="space-y-3 self-start">
           {faq.items.map((f) => (
-            <details key={f.q} className="group py-4">
+            <details key={f.q} className="group rounded-[1.25rem] bg-marfim px-5 py-2.5">
               <summary className="flex min-h-11 cursor-pointer list-none items-center justify-between gap-4 font-serif text-xl font-medium text-petroleo [&::-webkit-details-marker]:hidden">
                 {f.q}
                 <PlusIcon

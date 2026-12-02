@@ -11,7 +11,7 @@ export default function Locations() {
           <Ornament className="mt-4" />
           <p className="lead mt-4">{locations.intro}</p>
 
-          <ul className="mt-6 divide-y divide-salvia border-y border-salvia">
+          <ul className="mt-6 space-y-2">
             {locations.items.map((l) => (
               <li key={l.name} className="flex gap-4 py-3.5">
                 {l.map ? (

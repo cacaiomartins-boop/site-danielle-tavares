@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
 import { clinic, intro } from "../data/clinic";
-import { LeafMark } from "./Decor";
+import { IntroPlants, LeafMark } from "./Decor";
 
 // Abertura no estilo do cartão com o logotipo: o galho se desenha, o nome e a frase aparecem e a cortina sobe.
 // Dura ~2,8 s e toca a cada carregamento. Clique para pular.
@@ -29,6 +29,7 @@ export default function Intro() {
         if (e.animationName === "intro-out" || e.animationName === "fade-out") finish();
       }}
     >
+      <IntroPlants />
       <LeafMark draw className="h-20 w-14 text-champagne" />
       <p className="intro-name font-serif text-4xl font-medium md:text-6xl">{clinic.shortName}</p>
       <p className="intro-sub max-w-[32ch] text-xs font-medium uppercase tracking-[0.28em] text-champagne md:max-w-none md:text-sm">

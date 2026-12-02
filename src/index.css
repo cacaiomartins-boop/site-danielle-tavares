@@ -122,6 +122,24 @@ body {
   stroke-dashoffset: 1;
   animation: draw 1s ease-out 0.1s forwards;
 }
+.intro-plant path,
+.intro-plant ellipse {
+  stroke-dasharray: 1;
+  stroke-dashoffset: 1;
+  animation: draw 1.1s ease-out var(--pd, 0s) forwards;
+}
+.intro-plant {
+  transform-origin: 50% 100%;
+  animation: plant-in 1.8s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+@keyframes plant-in {
+  from {
+    transform: scale(0.94);
+  }
+  to {
+    transform: none;
+  }
+}
 .intro-name,
 .intro-sub,
 .intro-tagline {
@@ -182,6 +200,14 @@ html[data-intro="on"] .rise {
   }
   .intro {
     animation: fade-out 0.5s ease 2.2s forwards;
+  }
+  .intro-plant {
+    animation: fade-in 0.8s ease 0.2s both;
+  }
+  .intro-plant path,
+  .intro-plant ellipse {
+    stroke-dashoffset: 0;
+    animation: none;
   }
   .intro-line {
     stroke-dashoffset: 0;

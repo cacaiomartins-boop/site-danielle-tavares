@@ -6,7 +6,7 @@ function Items({ items }: { items: TimelineItem[] }) {
   return (
     <ul className="grid gap-x-8 gap-y-5 md:grid-cols-2">
       {items.map((i) => (
-        <li key={i.title + (i.years ?? "")} className="border-l border-champagne pl-5 leading-relaxed">
+        <li key={i.title + (i.years ?? "")} className="leading-relaxed">
           {i.years && <p className="text-sm font-medium uppercase tracking-wide text-petroleo">{i.years}</p>}
           <p className="text-base font-medium text-petroleo">{i.title}</p>
           {i.where && <p className="text-base text-petroleo">{i.where}</p>}
