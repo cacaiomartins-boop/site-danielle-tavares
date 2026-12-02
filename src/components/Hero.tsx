@@ -8,7 +8,7 @@ export default function Hero() {
   return (
     // A faixa logo abaixo ocupa ~8rem, então topo + faixa cabem juntos na primeira tela
     <section id="topo" className="relative flex items-center overflow-hidden md:min-h-[min(calc(100dvh-12rem),38rem)]">
-      <Branch className="-bottom-6 -right-10 hidden h-[22rem] w-[14rem] rotate-6 text-areia md:block" />
+      <Branch className="-bottom-6 -right-10 hidden h-[22rem] w-[14rem] rotate-6 text-champagne md:block" />
 
       <div className="container-x relative grid items-center gap-7 py-10 md:grid-cols-[1.25fr_0.75fr] md:gap-14 md:py-8">
         <div>

@@ -52,13 +52,13 @@ export function LeafMark({ className = "", draw = false }: P & { draw?: boolean 
 }
 
 /** Pequeno enfeite abaixo dos títulos */
-export function Ornament({ className = "", center = false }: P & { center?: boolean }) {
+export function Ornament({ className = "", center = false, tone = "text-champagne" }: P & { center?: boolean; tone?: string }) {
   return (
     <svg
       viewBox="0 0 72 12"
       width="72"
       height="12"
-      className={`text-champagne ${center ? "mx-auto" : ""} ${className}`}
+      className={`${tone} ${center ? "mx-auto" : ""} ${className}`}
       aria-hidden="true"
     >
       <path d="M0 6 H28" {...line} />

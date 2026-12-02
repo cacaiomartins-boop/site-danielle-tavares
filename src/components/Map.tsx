@@ -52,7 +52,7 @@ export default function MapSection() {
           <p className="mt-5 font-serif text-xl font-medium italic text-petroleo">{mapSection.online}</p>
         </div>
 
-        <div className="overflow-hidden rounded-[1.5rem] bg-areia">
+        <div className="overflow-hidden rounded-[1.5rem] bg-champagne">
           <iframe
             key={place.query}
             title={`Mapa do consultório em ${place.name}`}

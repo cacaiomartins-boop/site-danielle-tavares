@@ -2,7 +2,7 @@ import { clinic, emergency } from "../data/clinic";
 
 export default function Footer() {
   return (
-    <footer className="bg-areia py-9 md:py-10">
+    <footer className="bg-champagne py-9 md:py-10">
       <div className="container-x grid gap-6 text-base text-petroleo md:grid-cols-3 md:gap-10">
         <div>
           <p className="font-serif text-xl font-medium text-petroleo">{clinic.name}</p>

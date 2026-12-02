@@ -4,20 +4,20 @@ import { PinIcon, VideoIcon, WhatsAppIcon } from "./Icons";
 
 export default function Locations() {
   return (
-    <section id="atendimento" className="section bg-areia">
+    <section id="atendimento" className="section bg-champagne">
       <div className="container-x relative grid items-start gap-8 md:grid-cols-[1.05fr_0.95fr] md:gap-14">
         <div>
           <h2 className="h2 md:!text-[2.6rem]">{locations.title}</h2>
-          <Ornament className="mt-4" />
+          <Ornament className="mt-4" tone="text-petroleo" />
           <p className="lead mt-4">{locations.intro}</p>
 
           <ul className="mt-6 space-y-2">
             {locations.items.map((l) => (
               <li key={l.name} className="flex gap-4 py-3.5">
                 {l.map ? (
-                  <PinIcon size="1.5rem" className="mt-1 shrink-0 text-champagne" aria-hidden="true" />
+                  <PinIcon size="1.5rem" className="mt-1 shrink-0 text-petroleo" aria-hidden="true" />
                 ) : (
-                  <VideoIcon size="1.5rem" className="mt-1 shrink-0 text-champagne" aria-hidden="true" />
+                  <VideoIcon size="1.5rem" className="mt-1 shrink-0 text-petroleo" aria-hidden="true" />
                 )}
                 <div className="flex-1">
                   <div className="flex items-baseline justify-between gap-4">

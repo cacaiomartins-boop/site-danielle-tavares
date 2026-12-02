@@ -15,7 +15,7 @@ function Intro() {
           <p className="mt-4 font-serif text-2xl font-medium italic leading-snug text-champagne">{approach.subtitle}</p>
         </div>
         <div>
-          <div className="prose-d !text-areia">
+          <div className="prose-d !text-marfim">
             {approach.intro.map((p) => (
               <p key={p}>{p}</p>
             ))}
@@ -67,11 +67,11 @@ function Perspectives() {
 
 function Uniqueness() {
   return (
-    <section id="singularidade" className="section bg-areia">
+    <section id="singularidade" className="section bg-champagne">
       <div className="container-x relative grid items-center gap-7 md:grid-cols-[0.85fr_1.15fr] md:gap-16">
         <div>
           <h2 className="h2">{uniqueness.title}</h2>
-          <Ornament className="mt-4" />
+          <Ornament className="mt-4" tone="text-petroleo" />
         </div>
         <div className="prose-d">
           {uniqueness.paragraphs.map((p) => (

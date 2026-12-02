@@ -7,10 +7,10 @@ export default function Header() {
   const [open, setOpen] = useState(false);
 
   return (
-    <header className="sticky top-0 z-40 bg-areia">
+    <header className="sticky top-0 z-40 bg-champagne">
       <div className="container-x flex h-16 items-center justify-between">
         <a href="#topo" className="flex items-center gap-2.5 font-serif text-xl font-medium text-petroleo">
-          <LeafMark className="h-7 w-5 text-champagne" />
+          <LeafMark className="h-7 w-5 text-petroleo" />
           {clinic.shortName}
         </a>
 
@@ -37,7 +37,7 @@ export default function Header() {
       </div>
 
       {open && (
-        <nav className="bg-areia md:hidden" aria-label="Principal">
+        <nav className="bg-champagne md:hidden" aria-label="Principal">
           <div className="container-x flex flex-col py-3">
             {nav.map((l) => (
               <a key={l.href} href={l.href} onClick={() => setOpen(false)} className="py-3 text-lg text-petroleo">

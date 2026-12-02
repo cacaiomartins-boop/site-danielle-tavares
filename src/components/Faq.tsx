@@ -4,11 +4,11 @@ import { PlusIcon, WhatsAppIcon } from "./Icons";
 
 export default function Faq() {
   return (
-    <section id="duvidas" className="section bg-areia">
+    <section id="duvidas" className="section bg-champagne">
       <div className="container-x relative grid gap-7 md:grid-cols-[0.75fr_1.25fr] md:gap-16">
         <div>
           <h2 className="h2">{faq.title}</h2>
-          <Ornament className="mt-4" />
+          <Ornament className="mt-4" tone="text-petroleo" />
           <p className="lead mt-4">{faq.intro}</p>
           <a href={whatsappUrl()} target="_blank" rel="noreferrer" className="btn-primary mt-6">
             <WhatsAppIcon size="1.375rem" /> {clinic.cta}

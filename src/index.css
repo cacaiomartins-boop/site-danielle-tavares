@@ -64,7 +64,7 @@ body {
     @apply transition duration-150 ease-out active:scale-[0.98];
   }
   .btn-primary {
-    @apply btn bg-petroleo text-marfim hover:bg-champagne hover:text-petroleo;
+    @apply btn bg-petroleo text-marfim hover:bg-salvia hover:text-petroleo;
   }
   .btn-ghost {
     @apply btn border border-salvia text-petroleo hover:bg-petroleo hover:text-marfim;
