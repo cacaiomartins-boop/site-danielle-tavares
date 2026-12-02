@@ -1,5 +1,5 @@
 import { useEffect, useState } from "react";
-import { clinic, intro } from "../data/clinic";
+import { clinic } from "../data/clinic";
 import { LeafMark } from "./Decor";
 
 // Metade de uma folha grande (a outra metade é o espelho). Fechadas, as duas formam uma folha inteira.
@@ -48,13 +48,7 @@ export default function Intro() {
       <div className="intro-center flex flex-col items-center gap-3 text-center">
         <LeafMark draw className="h-20 w-14 text-petroleo" />
         <p className="intro-name font-serif text-4xl font-medium text-petroleo md:text-6xl">{clinic.shortName}</p>
-        <p className="intro-sub max-w-[24ch] text-xs font-medium uppercase tracking-[0.26em] text-petroleo md:max-w-none md:text-sm">
-          {intro.subtitle}
-        </p>
         <span className="intro-rule mt-1" />
-        <p className="intro-tagline max-w-[30ch] font-serif text-lg italic leading-snug text-petroleo md:max-w-[44ch] md:text-2xl">
-          {intro.tagline}
-        </p>
       </div>
       <div className="intro-leaf intro-leaf-l">
         <HalfLeaf fill="fill-salvia" />

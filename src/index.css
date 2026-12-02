@@ -194,7 +194,7 @@ body {
   height: 1px;
   background: theme("colors.champagne");
   transform: scaleX(0);
-  animation: grow 0.7s ease-out 2.15s forwards;
+  animation: grow 0.7s ease-out 2s forwards;
 }
 .intro-tagline {
   animation-delay: 2.3s;
@@ -259,7 +259,7 @@ html[data-intro="on"] .rise {
   }
   .intro-rule {
     transform: none;
-    animation: fade-in 0.6s ease 2.15s both;
+    animation: fade-in 0.6s ease 2s both;
   }
   html[data-intro="on"] .rise {
     animation: fade-in 0.6s ease both;

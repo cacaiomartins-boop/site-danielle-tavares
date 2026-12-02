@@ -49,9 +49,9 @@ export default function Hero() {
           <img
             src={clinic.images.portrait}
             alt={`${clinic.name}, ${clinic.title.toLowerCase()}`}
-            className="relative aspect-[4/5] w-full rounded-t-full rounded-b-[1.5rem] object-cover object-[30%_50%]"
-            width={672}
-            height={672}
+            className="relative aspect-[4/5] w-full rounded-t-full rounded-b-[1.5rem] object-cover object-[0%_50%]"
+            width={640}
+            height={640}
           />
           <Sprig seed={21} palette={PAL_MARFIM} className="-bottom-3 -right-9 h-[8.5rem] w-[5.7rem] -scale-x-100" />
           <div className="absolute -bottom-4 -left-5 rounded-2xl bg-champagne px-5 py-3 text-marfim">

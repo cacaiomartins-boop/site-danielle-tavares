@@ -16,7 +16,7 @@ export const clinic = {
   // Rótulo único do botão de ação, repetido no menu, no topo, em "Consultórios" e no fim da página.
   cta: "Agende sua consulta",
   images: {
-    portrait: "/img/danielle-centralizada.webp",
+    portrait: "/img/danielle-nova.webp",
     leblon: "/img/consultorio-leblon.webp",
     // Fotografia delicada (expansão, movimento, vitalidade) para "Quando procurar psicoterapia?".
     // Coloque o arquivo em public/img e escreva o caminho aqui (ex.: "/img/vitalidade.jpg").
