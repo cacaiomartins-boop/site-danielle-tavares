@@ -64,6 +64,8 @@ export const about = {
 export const approach = {
   title: "Minha abordagem clínica",
   subtitle: "Um olhar ampliado sobre a experiência humana",
+  // Frase em destaque, abaixo do subtítulo (pedido dela em 04/12/2026)
+  quote: "A psicoterapia não se limita à elaboração do sofrimento. Ela também pode abrir caminhos para uma vida mais leve, vibrante e significativa.",
   intro: [
     "Ao longo da minha trajetória profissional, o aprofundamento em diferentes abordagens psicoterapêuticas ampliou minha compreensão do funcionamento humano e das múltiplas dimensões que constituem nossa experiência.",
     "A articulação entre a Psicanálise, a Análise Bioenergética, a Biossíntese e a Experiência Somática permite um olhar clínico mais abrangente, que contempla a história de vida, os processos inconscientes, os vínculos afetivos, as manifestações corporais e o funcionamento do sistema nervoso.",

@@ -55,10 +55,6 @@ export default function Hero() {
             height={640}
           />
           <Sprig seed={21} palette={PAL_MARFIM} className="-bottom-3 -right-9 h-[8.5rem] w-[5.7rem] -scale-x-100" />
-          <div className="absolute -bottom-4 -left-5 max-w-[16rem] rounded-2xl bg-petroleo px-5 py-3 text-marfim">
-            <p className="font-serif text-base font-medium leading-snug">{clinic.title}</p>
-            <p className="text-sm">{clinic.crp}</p>
-          </div>
         </div>
       </div>
     </section>
