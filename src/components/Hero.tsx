@@ -1,10 +1,12 @@
-import { clinic, hero, whatsappUrl } from "../data/clinic";
+import { useLang } from "../i18n";
 import { WhatsAppIcon } from "./Icons";
 import { PAL_MARFIM, Sprig, Tree } from "./Foliage";
 
 const delay = (s: number) => ({ "--d": `${s}s` }) as React.CSSProperties;
 
 export default function Hero() {
+  const { c, wa } = useLang();
+  const { clinic, hero } = c;
   return (
     // A faixa logo abaixo ocupa ~8rem, então topo + faixa cabem juntos na primeira tela
     <section id="topo" className="relative flex items-center overflow-hidden md:min-h-[min(calc(100dvh-13rem),38rem)]">
@@ -34,7 +36,7 @@ export default function Hero() {
           </p>
 
           <div className="rise mt-7 md:mt-8" style={delay(0.3)}>
-            <a href={whatsappUrl()} target="_blank" rel="noreferrer" className="btn-primary">
+            <a href={wa()} target="_blank" rel="noreferrer" className="btn-primary">
               <WhatsAppIcon size="1.375rem" /> {clinic.cta}
             </a>
           </div>

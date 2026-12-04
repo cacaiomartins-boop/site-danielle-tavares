@@ -1,9 +1,11 @@
-import { clinic, locations, whatsappUrl } from "../data/clinic";
+import { useLang } from "../i18n";
 import { Ornament } from "./Decor";
 import { GHOST_MARFIM, Sprig } from "./Foliage";
 import { PinIcon, VideoIcon, WhatsAppIcon } from "./Icons";
 
 export default function Locations() {
+  const { c, wa } = useLang();
+  const { clinic, locations, ui } = c;
   return (
     <section id="atendimento" className="section">
       <Sprig seed={6} palette={GHOST_MARFIM} stem="stroke-areia" className="-left-4 bottom-0 hidden h-[14rem] w-[9.4rem] md:block" />
@@ -31,7 +33,7 @@ export default function Locations() {
                         rel="noreferrer"
                         className="shrink-0 text-base font-medium text-petroleo hover:underline"
                       >
-                        Ver no mapa
+                        {ui.seeOnMap}
                       </a>
                     )}
                   </div>
@@ -46,7 +48,7 @@ export default function Locations() {
         <div>
           <img
             src={clinic.images.leblon}
-            alt="Fachada do prédio do consultório no Leblon, Rio de Janeiro"
+            alt={ui.facadeAlt}
             className="aspect-[16/9] w-full rounded-[1.5rem] object-cover"
             loading="lazy"
             width={1280}
@@ -58,7 +60,7 @@ export default function Locations() {
               <p key={p}>{p}</p>
             ))}
           </div>
-          <a href={whatsappUrl()} target="_blank" rel="noreferrer" className="btn-primary mt-5">
+          <a href={wa()} target="_blank" rel="noreferrer" className="btn-primary mt-5">
             <WhatsAppIcon size="1.375rem" /> {clinic.cta}
           </a>
         </div>

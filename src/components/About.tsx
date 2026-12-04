@@ -1,8 +1,9 @@
-import { about, beyond } from "../data/clinic";
+import { useLang } from "../i18n";
 import { Ornament } from "./Decor";
 import { PAL_AREIA, PAL_MARFIM, Sprig, Tree } from "./Foliage";
 
 export default function About() {
+  const { about, beyond } = useLang().c;
   return (
     <section id="sobre" className="section">
       <Tree seed={4} palette={PAL_MARFIM} className="-right-8 bottom-0 hidden h-[24rem] w-[17rem] xl:block" />

@@ -1,9 +1,11 @@
-import { clinic, cta, whatsappUrl } from "../data/clinic";
+import { useLang } from "../i18n";
 import { LeafMark, Ornament } from "./Decor";
 import { PAL_AREIA, Sprig } from "./Foliage";
 import { WhatsAppIcon } from "./Icons";
 
 export default function Cta() {
+  const { c, wa } = useLang();
+  const { clinic, cta } = c;
   return (
     <section className="section bg-areia">
       <div className="container-x relative">
@@ -21,7 +23,7 @@ export default function Cta() {
             ))}
           </div>
           <p className="mx-auto mt-4 max-w-xl text-base leading-relaxed text-marfim">{cta.places}</p>
-          <a href={whatsappUrl()} target="_blank" rel="noreferrer" className="btn-primary mt-7 !bg-marfim !text-petroleo hover:!bg-areia">
+          <a href={wa()} target="_blank" rel="noreferrer" className="btn-primary mt-7 !bg-marfim !text-petroleo hover:!bg-areia">
             <WhatsAppIcon size="1.375rem" /> {clinic.cta}
           </a>
         </div>

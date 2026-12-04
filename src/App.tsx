@@ -13,10 +13,12 @@ import MapSection from "./components/Map";
 import Footer from "./components/Footer";
 import WhatsAppFloat from "./components/WhatsAppFloat";
 import Intro from "./components/Intro";
+import { LangProvider } from "./i18n";
 
 export default function App() {
   return (
     // Ícones delicados (traço fino), como ela pediu
+    <LangProvider>
     <IconContext.Provider value={{ weight: "light" }}>
       <Intro />
       <Header />
@@ -35,5 +37,6 @@ export default function App() {
       <Footer />
       <WhatsAppFloat />
     </IconContext.Provider>
+    </LangProvider>
   );
 }

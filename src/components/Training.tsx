@@ -1,5 +1,6 @@
 import { useState } from "react";
-import { training, type TimelineItem } from "../data/clinic";
+import type { TimelineItem } from "../data/clinic";
+import { useLang } from "../i18n";
 import { Ornament } from "./Decor";
 
 function Items({ items }: { items: TimelineItem[] }) {
@@ -18,6 +19,7 @@ function Items({ items }: { items: TimelineItem[] }) {
 }
 
 export default function Training() {
+  const { training, ui } = useLang().c;
   const [tab, setTab] = useState(0);
 
   return (
@@ -32,10 +34,10 @@ export default function Training() {
             ))}
           </div>
 
-          <div role="tablist" aria-label="Formação" className="mt-6 flex flex-col gap-2.5">
-            {training.categories.map((c, i) => (
+          <div role="tablist" aria-label={ui.tabsTraining} className="mt-6 flex flex-col gap-2.5">
+            {training.categories.map((cat, i) => (
               <button
-                key={c.label}
+                key={cat.label}
                 type="button"
                 role="tab"
                 id={`aba-formacao-${i}`}
@@ -48,7 +50,7 @@ export default function Training() {
                     : "border-salvia text-petroleo hover:border-salvia"
                 }`}
               >
-                {c.label}
+                {cat.label}
               </button>
             ))}
           </div>

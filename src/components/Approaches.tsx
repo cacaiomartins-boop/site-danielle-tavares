@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { approach, beyond, uniqueness } from "../data/clinic";
+import { useLang } from "../i18n";
 import { Ornament } from "./Decor";
 import { GHOST_MARFIM, PAL_AREIA, Sprig, Tree } from "./Foliage";
 
@@ -7,6 +7,7 @@ import { GHOST_MARFIM, PAL_AREIA, Sprig, Tree } from "./Foliage";
 // Cada uma cabe na altura da tela no computador.
 
 function Intro() {
+  const { approach } = useLang().c;
   return (
     <section id="abordagem" className="section bg-areia">
       <Tree seed={31} palette={PAL_AREIA} className="-left-10 bottom-0 hidden h-[17rem] w-[12.2rem] xl:block" />
@@ -32,14 +33,23 @@ function Intro() {
   );
 }
 
+// Uma imagem por abordagem, na mesma ordem das abas
+const PERSPECTIVE_IMAGES = [
+  { src: "/img/abordagem-psicanalise.webp" },
+  { src: "/img/abordagem-bioenergetica.webp" },
+  { src: "/img/abordagem-biossintese.webp" },
+  { src: "/img/abordagem-somatica.webp" },
+];
+
 function Perspectives() {
+  const { approach, ui } = useLang().c;
   const [tab, setTab] = useState(0);
   const current = approach.perspectives[tab];
 
   return (
     <section id="perspectivas" className="section">
       <div className="container-x relative">
-        <div role="tablist" aria-label="Abordagens" className="flex flex-wrap gap-3">
+        <div role="tablist" aria-label={ui.tabsApproaches} className="flex flex-wrap gap-3">
           {approach.perspectives.map((p, i) => (
             <button
               key={p.name}
@@ -56,10 +66,27 @@ function Perspectives() {
           ))}
         </div>
 
-        <div id="painel-abordagem" role="tabpanel" aria-labelledby={`aba-abordagem-${tab}`} className="mt-7 md:mt-9">
-          <h3 className="font-serif text-3xl font-medium text-petroleo md:text-[2.4rem]">{current.name}</h3>
-          <Ornament className="mt-3" />
-          <div className="prose-d mt-6 md:columns-2 md:gap-x-12 [&>p]:break-inside-avoid-column">
+        <div
+          id="painel-abordagem"
+          role="tabpanel"
+          aria-labelledby={`aba-abordagem-${tab}`}
+          className="mt-7 grid items-start gap-7 md:mt-9 md:grid-cols-[0.8fr_1.2fr] md:gap-14"
+        >
+          <div>
+            <h3 className="font-serif text-3xl font-medium text-petroleo md:text-[2.4rem]">{current.name}</h3>
+            <Ornament className="mt-3" />
+            {/* Imagem de cada abordagem, retangular (formato que ela preferiu em 04/12/2026) */}
+            <img
+              key={tab}
+              src={PERSPECTIVE_IMAGES[tab].src}
+              alt=""
+              className="mt-6 aspect-[3/2] w-full rounded-2xl object-cover"
+              width={1536}
+              height={1024}
+              loading="lazy"
+            />
+          </div>
+          <div className="prose-d md:pt-3">
             {current.paragraphs.map((p) => (
               <p key={p}>{p}</p>
             ))}
@@ -71,6 +98,7 @@ function Perspectives() {
 }
 
 function Uniqueness() {
+  const { uniqueness } = useLang().c;
   return (
     <section id="singularidade" className="section bg-areia">
       <Sprig seed={12} palette={PAL_AREIA} className="-right-2 bottom-0 hidden h-[15rem] w-[10rem] xl:block" />
@@ -90,6 +118,7 @@ function Uniqueness() {
 }
 
 function Beyond() {
+  const { beyond } = useLang().c;
   return (
     <section id="vitalidade" className="section">
       <Tree seed={17} palette={GHOST_MARFIM} stem="stroke-areia" className="-right-10 bottom-0 hidden h-[24rem] w-[17rem] md:block" />

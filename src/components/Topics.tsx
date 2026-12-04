@@ -1,10 +1,11 @@
-import { clinic, topics } from "../data/clinic";
+import { useLang } from "../i18n";
 import { Ornament } from "./Decor";
 import { PAL_AREIA, Tree } from "./Foliage";
 import { CheckIcon } from "./Icons";
 
 // Foto delicada de "expansão, movimento e vitalidade": só aparece quando houver arquivo em clinic.images.vitality.
 function VitalityPhoto() {
+  const { clinic } = useLang().c;
   if (clinic.images.vitality) {
     return (
       <img
@@ -20,6 +21,7 @@ function VitalityPhoto() {
 }
 
 export default function Topics() {
+  const { clinic, topics } = useLang().c;
   return (
     <section className="section bg-areia">
       <Tree seed={23} palette={PAL_AREIA} className="right-[7%] top-6 hidden h-[16rem] w-[11.4rem] lg:block" />

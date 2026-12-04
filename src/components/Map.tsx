@@ -1,9 +1,11 @@
 import { useState } from "react";
-import { mapEmbedUrl, mapOpenUrl, mapSection } from "../data/clinic";
+import { mapEmbedUrl, mapOpenUrl } from "../data/clinic";
+import { useLang } from "../i18n";
 import { Ornament } from "./Decor";
 import { PinIcon } from "./Icons";
 
 export default function MapSection() {
+  const { mapSection, ui } = useLang().c;
   const [active, setActive] = useState(0);
   const place = mapSection.places[active];
 
@@ -15,7 +17,7 @@ export default function MapSection() {
           <Ornament className="mt-4" />
           <p className="lead mt-4">{mapSection.intro}</p>
 
-          <div role="tablist" aria-label="Consultórios" className="mt-5 flex flex-wrap gap-3">
+          <div role="tablist" aria-label={ui.tabsOffices} className="mt-5 flex flex-wrap gap-3">
             {mapSection.places.map((p, i) => (
               <button
                 key={p.name}
@@ -46,7 +48,7 @@ export default function MapSection() {
             rel="noreferrer"
             className="mt-2 inline-block text-base font-medium text-petroleo hover:underline"
           >
-            Abrir no Google Maps
+            {ui.openMaps}
           </a>
 
           <p className="mt-5 font-serif text-xl font-medium italic text-petroleo">{mapSection.online}</p>
@@ -55,8 +57,8 @@ export default function MapSection() {
         <div className="overflow-hidden rounded-[1.5rem] bg-areia">
           <iframe
             key={place.query}
-            title={`Mapa do consultório em ${place.name}`}
-            src={mapEmbedUrl(place.query)}
+            title={`${ui.mapOf} ${place.name}`}
+            src={mapEmbedUrl(place.query, ui.mapHl)}
             className="block h-[20rem] w-full md:h-[26rem]"
             loading="lazy"
             referrerPolicy="no-referrer-when-downgrade"

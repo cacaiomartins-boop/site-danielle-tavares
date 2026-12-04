@@ -1,9 +1,11 @@
-import { clinic, faq, whatsappUrl } from "../data/clinic";
+import { useLang } from "../i18n";
 import { Ornament } from "./Decor";
 import { PAL_MARFIM, Tree } from "./Foliage";
 import { PlusIcon, WhatsAppIcon } from "./Icons";
 
 export default function Faq() {
+  const { c, wa } = useLang();
+  const { clinic, faq } = c;
   return (
     <section id="duvidas" className="section">
       <Tree seed={9} palette={PAL_MARFIM} className="-left-6 bottom-0 hidden h-[17rem] w-[12rem] xl:block" />
@@ -12,7 +14,7 @@ export default function Faq() {
           <h2 className="h2">{faq.title}</h2>
           <Ornament className="mt-4" tone="text-champagne" />
           <p className="lead mt-4">{faq.intro}</p>
-          <a href={whatsappUrl()} target="_blank" rel="noreferrer" className="btn-primary mt-6">
+          <a href={wa()} target="_blank" rel="noreferrer" className="btn-primary mt-6">
             <WhatsAppIcon size="1.375rem" /> {clinic.cta}
           </a>
         </div>

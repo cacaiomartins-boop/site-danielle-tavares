@@ -223,8 +223,8 @@ export const mapSection = {
   ],
 };
 
-export const mapEmbedUrl = (query: string) =>
-  `https://maps.google.com/maps?q=${encodeURIComponent(query)}&z=17&hl=pt-BR&output=embed`;
+export const mapEmbedUrl = (query: string, hl = "pt-BR") =>
+  `https://maps.google.com/maps?q=${encodeURIComponent(query)}&z=17&hl=${hl}&output=embed`;
 
 export const mapOpenUrl = (query: string) =>
   `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(query)}`;
@@ -368,5 +368,36 @@ export const intro = {
   tagline: "Uma escuta que integra corpo, mente e emoções, para uma vida mais leve, vibrante e significativa.",
 };
 
+// Textos fixos da interface (botões, rótulos de acessibilidade, título da aba). Cada idioma tem a sua versão.
+export const ui = {
+  htmlLang: "pt-BR",
+  mapHl: "pt-BR",
+  pageTitle: "Danielle Tavares Siqueira | Psicóloga e Psicanalista no Leblon e Copacabana, RJ",
+  pageDescription:
+    "Psicóloga, psicanalista e psicoterapeuta corporal, com quase 30 anos de experiência clínica. Atendimento presencial no Leblon e em Copacabana (Rio de Janeiro) e online. CRP 05/26048.",
+  language: "Idioma",
+  menuOpen: "Abrir menu",
+  menuClose: "Fechar menu",
+  navLabel: "Principal",
+  summaryLabel: "Resumo",
+  whatsappFloat: "Chamar no WhatsApp",
+  seeOnMap: "Ver no mapa",
+  openMaps: "Abrir no Google Maps",
+  mapOf: "Mapa do consultório em",
+  facadeAlt: "Fachada do prédio do consultório no Leblon, Rio de Janeiro",
+  tabsOffices: "Consultórios",
+  tabsTraining: "Formação",
+  tabsApproaches: "Abordagens",
+  placesLine: "Leblon · Copacabana · Online",
+  whatsappWord: "WhatsApp",
+  doctoraliaProfile: "Perfil no Doctoralia",
+};
+
 export const whatsappUrl = (message = clinic.whatsappMessage) =>
   `https://wa.me/${clinic.whatsapp}?text=${encodeURIComponent(message)}`;
+
+// Pacote completo em português (os outros idiomas ficam em es.ts e en.ts, com a mesma forma)
+export const pt = {
+  clinic, nav, hero, trust, about, approach, uniqueness, beyond, topics, locations, mapSection, training, faq, cta, emergency, ui,
+};
+export type Content = typeof pt;
