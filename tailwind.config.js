@@ -3,15 +3,16 @@ export default {
   content: ["./index.html", "./src/**/*.{ts,tsx}"],
   theme: {
     extend: {
-      // Paleta enviada pela Danielle (02/12/2026): SÓ estas 5 cores, em tudo (sem derivadas, sem transparência).
-      // Proporção pedida: ~65% marfim, 20% petróleo, 10% sálvia/areia, 5% champagne nos detalhes.
+      // Paleta ajustada a pedido dela (04/12/2026): verde mais profundo e bege menos amarelado (mais frio, "greige").
+      // "petroleo" agora é o verde profundo (texto, botões, cabeçalho, rodapé, cartões); "champagne" ficou só nos detalhes.
       colors: {
-        marfim: "#FAF8F4",
-        areia: "#E7DED2",
-        salvia: "#87968B",
-        petroleo: "#3E6A70", // petróleo suave (texto, botões)
-        "petroleo-escuro": "#24454A", // só para texto sobre champagne (contraste)
-        champagne: "#C2A47D",
+        marfim: "#F8F7F3",
+        areia: "#E8E5DE",
+        "areia-clara": "#F1EFEA", // caixa da citação (pedido: um pouco mais clara)
+        salvia: "#87988C",
+        petroleo: "#2B4F42", // verde profundo
+        "petroleo-escuro": "#1D382F",
+        champagne: "#B9A887", // detalhes (menos amarelado)
       },
       fontFamily: {
         serif: ['"Cormorant Garamond"', "Georgia", "serif"],

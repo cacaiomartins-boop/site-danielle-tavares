@@ -2,17 +2,16 @@ import { clinic, emergency } from "../data/clinic";
 
 export default function Footer() {
   return (
-    <footer className="bg-champagne py-9 md:py-10">
+    <footer className="bg-petroleo py-9 md:py-10">
       <div className="container-x grid gap-6 text-base text-marfim md:grid-cols-3 md:gap-10">
         <div>
           <p className="font-serif text-xl font-medium text-marfim">{clinic.name}</p>
-          <p>
-            {clinic.title} · {clinic.crp}
-          </p>
+          <p>{clinic.title}</p>
+          <p>{clinic.crp}</p>
           <p className="mt-3">Leblon · Copacabana · Online</p>
           <p>WhatsApp {clinic.whatsappLabel}</p>
           <p>
-            <a href={`mailto:${clinic.email}`} className="underline underline-offset-4 hover:text-petroleo-escuro">
+            <a href={`mailto:${clinic.email}`} className="underline underline-offset-4 hover:text-areia">
               {clinic.email}
             </a>
           </p>
@@ -29,7 +28,7 @@ export default function Footer() {
               href={clinic.doctoralia}
               target="_blank"
               rel="noreferrer"
-              className="underline underline-offset-4 hover:text-petroleo-escuro"
+              className="underline underline-offset-4 hover:text-areia"
             >
               Perfil no Doctoralia
             </a>

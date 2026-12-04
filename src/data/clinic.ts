@@ -5,7 +5,7 @@
 export const clinic = {
   name: "Danielle Tavares Siqueira",
   shortName: "Danielle Tavares",
-  title: "Psicóloga e Psicanalista",
+  title: "Psicóloga, psicanalista e psicoterapeuta corporal",
   crp: "CRP 05/26048",
   whatsapp: "5521997318579",
   whatsappLabel: "(21) 99731-8579",
@@ -38,21 +38,25 @@ export const hero = {
   titleStart: "Um espaço de escuta, transformação e integração ",
   titleEm: "entre corpo e mente.",
   text: "Psicóloga, psicanalista e psicoterapeuta corporal, com quase 30 anos de experiência clínica.",
+  text2:
+    "Uma abordagem integrativa que favorece o autoconhecimento, a transformação emocional e a construção de uma vida mais leve, plena e vibrante.",
   places: "Atendimento presencial no Leblon e em Copacabana · Atendimento online",
 };
 
 // Faixa logo abaixo do topo (sem a nota do Doctoralia, a pedido dela)
 export const trust = [
-  { title: "Desde 1997", text: "Experiência clínica e formação continuada" },
-  { title: "Uma abordagem integrativa", text: "Psicanálise, psicoterapia corporal e regulação do sistema nervoso" },
-  { title: "Atendimento personalizado", text: "Leblon, Copacabana e online" },
+  { title: "Desde 1997", text: "Em constante formação e aprimoramento profissional." },
+  { title: "Abordagem integrativa", text: "Integração entre psicanálise, psicoterapia corporal e regulação do sistema nervoso." },
+  { title: "Atendimento singular", text: "Um cuidado que respeita a história, o ritmo e a singularidade de cada pessoa." },
 ];
 
 export const about = {
   title: "Sobre mim",
   paragraphs: [
-    "Sou psicóloga, psicanalista e psicoterapeuta corporal, com quase 30 anos de clínica. Meu trabalho une a Psicanálise, a Análise Bioenergética, a Biossíntese e o Somatic Experiencing, com atenção à consciência corporal e à elaboração de experiências traumáticas.",
-    "Atendo crianças, adolescentes e adultos, no Leblon, em Copacabana e online. Também supervisiono psicólogos e coordeno programas de formação, sempre com rigor clínico e respeito à singularidade de cada pessoa.",
+    "Sou psicóloga, psicanalista e psicoterapeuta corporal, com quase 30 anos de experiência clínica.",
+    "Meu trabalho integra a Psicanálise, a Análise Bioenergética, a Biossíntese e o Somatic Experiencing®, abordagens que, em sua complementaridade, possibilitam uma compreensão mais ampla e profunda do ser humano, considerando as dimensões psíquica, emocional, corporal e relacional.",
+    "Atendo crianças, adolescentes e adultos, presencialmente no Leblon e em Copacabana, e também online.",
+    "Atuo ainda como docente, supervisora clínica e assistente em formações profissionais no Brasil e no exterior, aliando experiência, sensibilidade e rigor clínico ao respeito pela singularidade de cada pessoa.",
   ],
 };
 
@@ -136,7 +140,7 @@ export const beyond = {
   ],
   // Último parágrafo, em destaque (pedido dela)
   highlight:
-    "Mais do que aliviar o sofrimento, meu trabalho busca favorecer a construção de uma vida que possa ser vivida com maior presença, autonomia, leveza, vitalidade, prazer e sentido.",
+    "Mais do que aliviar o sofrimento, meu trabalho busca favorecer a construção de uma vida mais plena e vibrante, vivida com maior presença, liberdade, leveza, prazer e sentido.",
 };
 
 // ---------- Quando procurar psicoterapia? ----------

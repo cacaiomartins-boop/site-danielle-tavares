@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { training, type TimelineItem } from "../data/clinic";
-import { ArchLines, Ornament } from "./Decor";
+import { Ornament } from "./Decor";
 
 function Items({ items }: { items: TimelineItem[] }) {
   return (
@@ -22,7 +22,6 @@ export default function Training() {
 
   return (
     <section id="formacao" className="section bg-areia">
-      <ArchLines rings={5} className="pointer-events-none absolute -right-12 -bottom-6 hidden h-[26rem] w-[19rem] text-marfim md:block" />
       <div className="container-x relative grid items-start gap-7 md:grid-cols-[0.85fr_1.15fr] md:gap-14">
         <div>
           <h2 className="h2 md:!text-[2.6rem]">{training.title}</h2>

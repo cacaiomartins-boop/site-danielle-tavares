@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { approach, beyond, uniqueness } from "../data/clinic";
-import { ArchLines, Ornament } from "./Decor";
+import { Ornament } from "./Decor";
 import { GHOST_MARFIM, PAL_AREIA, Sprig, Tree } from "./Foliage";
 
 // "Minha abordagem clínica": 4 seções (introdução, as quatro perspectivas, singularidade, para além do sofrimento).
@@ -35,7 +35,6 @@ function Perspectives() {
 
   return (
     <section id="perspectivas" className="section">
-      <ArchLines rings={5} className="pointer-events-none absolute -right-12 top-4 hidden h-[28rem] w-[20rem] text-areia md:block" />
       <div className="container-x relative">
         <div role="tablist" aria-label="Abordagens" className="flex flex-wrap gap-3">
           {approach.perspectives.map((p, i) => (
@@ -71,7 +70,6 @@ function Perspectives() {
 function Uniqueness() {
   return (
     <section id="singularidade" className="section bg-areia">
-      <ArchLines rings={5} className="pointer-events-none absolute -left-[7.5rem] -bottom-4 hidden h-[28rem] w-[20rem] text-marfim md:block" />
       <Sprig seed={12} palette={PAL_AREIA} className="-right-2 bottom-0 hidden h-[15rem] w-[10rem] xl:block" />
       <div className="container-x relative grid items-center gap-7 md:grid-cols-[0.85fr_1.15fr] md:gap-16">
         <div>

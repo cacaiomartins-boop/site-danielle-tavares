@@ -1,5 +1,5 @@
 import { clinic, topics } from "../data/clinic";
-import { ArchLines, Ornament } from "./Decor";
+import { Ornament } from "./Decor";
 import { PAL_AREIA, Tree } from "./Foliage";
 import { CheckIcon } from "./Icons";
 
@@ -22,7 +22,6 @@ function VitalityPhoto() {
 export default function Topics() {
   return (
     <section className="section bg-areia">
-      <ArchLines rings={4} className="pointer-events-none absolute right-[4%] top-4 hidden h-[17rem] w-[12.6rem] text-marfim lg:block" />
       <Tree seed={23} palette={PAL_AREIA} className="right-[7%] top-6 hidden h-[16rem] w-[11.4rem] lg:block" />
       <div className="container-x relative">
         <div className={`grid items-center gap-7 md:gap-14 ${clinic.images.vitality ? "md:grid-cols-[1.25fr_0.75fr]" : ""}`}>

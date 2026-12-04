@@ -21,7 +21,7 @@ body {
 }
 
 html {
-  scroll-padding-top: 4rem;
+  scroll-padding-top: 5rem;
 }
 
 /* Antes do React montar, a abertura usa o fundo marfim para não piscar branco */
@@ -60,7 +60,7 @@ body {
   /* No computador cada seção ocupa a altura da tela (menos o menu) e o conteúdo fica centralizado.
      No celular os blocos têm 30% menos distância (py-10 em vez de py-14). */
   .section {
-    @apply relative overflow-hidden py-10 md:flex md:min-h-[min(calc(100dvh-4rem-1px),46rem)] md:items-center md:py-10;
+    @apply relative overflow-hidden py-10 md:flex md:min-h-[min(calc(100dvh-5rem-1px),46rem)] md:items-center md:py-10;
   }
   .h2 {
     @apply text-balance font-serif text-3xl font-medium leading-tight text-petroleo md:text-5xl;

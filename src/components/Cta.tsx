@@ -9,7 +9,7 @@ export default function Cta() {
       <div className="container-x relative">
         <Sprig seed={41} palette={PAL_AREIA} className="-left-4 -top-12 hidden h-[11rem] w-[7.3rem] md:block" />
         <Sprig seed={42} palette={PAL_AREIA} className="-right-4 -top-12 hidden h-[11rem] w-[7.3rem] -scale-x-100 md:block" />
-        <div className="relative rounded-[1.5rem] bg-champagne px-6 py-12 text-center text-marfim md:px-16 md:py-16">
+        <div className="relative rounded-[1.5rem] bg-petroleo px-6 py-12 text-center text-marfim md:px-16 md:py-16">
           <LeafMark className="mx-auto h-12 w-9 text-marfim" />
           <h2 className="mx-auto mt-5 max-w-[20ch] text-balance font-serif text-4xl font-medium md:text-[3.2rem] md:leading-[1.1]">
             {cta.title}
@@ -21,7 +21,7 @@ export default function Cta() {
             ))}
           </div>
           <p className="mx-auto mt-4 max-w-xl text-base leading-relaxed text-marfim">{cta.places}</p>
-          <a href={whatsappUrl()} target="_blank" rel="noreferrer" className="btn-primary mt-7 hover:!bg-marfim">
+          <a href={whatsappUrl()} target="_blank" rel="noreferrer" className="btn-primary mt-7 !bg-marfim !text-petroleo hover:!bg-areia">
             <WhatsAppIcon size="1.375rem" /> {clinic.cta}
           </a>
         </div>
