@@ -1,7 +1,7 @@
 import { useState } from "react";
 import { useLang } from "../i18n";
 import { Ornament } from "./Decor";
-import { GHOST_MARFIM, PAL_AREIA, Sprig, Tree } from "./Foliage";
+import { PAL_AREIA, Sprig, Tree } from "./Foliage";
 
 // "Minha abordagem clínica": 4 seções (introdução, as quatro perspectivas, singularidade, para além do sofrimento).
 // Cada uma cabe na altura da tela no computador.
@@ -70,26 +70,37 @@ function Perspectives() {
           id="painel-abordagem"
           role="tabpanel"
           aria-labelledby={`aba-abordagem-${tab}`}
-          className="mt-7 grid items-start gap-7 md:mt-9 md:grid-cols-[0.8fr_1.2fr] md:gap-14"
+          className="mt-7 grid items-start gap-7 md:mt-9 md:grid-cols-[0.92fr_1.08fr] md:gap-12"
         >
           <div>
-            <h3 className="font-serif text-3xl font-medium text-petroleo md:text-[2.4rem]">{current.name}</h3>
-            <Ornament className="mt-3" />
-            {/* Imagem de cada abordagem, retangular (formato que ela preferiu em 04/12/2026) */}
+            <h3 className="font-serif text-[2rem] font-medium text-petroleo md:text-[2.75rem]">{current.name}</h3>
+            {/* Imagem de cada abordagem, retangular e ~15% maior (pedido dela em 04/12/2026) */}
             <img
               key={tab}
               src={PERSPECTIVE_IMAGES[tab].src}
               alt=""
-              className="mt-6 aspect-[3/2] w-full rounded-2xl object-cover"
+              className="mt-5 aspect-[3/2] w-full rounded-2xl object-cover"
               width={1536}
               height={1024}
               loading="lazy"
             />
+            {/* Na Psicanálise a frase de destaque fica sob a imagem */}
+            {tab === 0 && (
+              <p className="mt-5 font-serif text-[1.3rem] font-medium italic leading-snug text-petroleo md:text-[1.4rem]">
+                {current.highlight}
+              </p>
+            )}
           </div>
           <div className="prose-d md:pt-3">
             {current.paragraphs.map((p) => (
               <p key={p}>{p}</p>
             ))}
+            {/* Nas demais, a frase de destaque fecha o texto, em verde-petróleo, serifada e itálica */}
+            {tab !== 0 && (
+              <p className="!mt-5 border-l-2 border-champagne pl-4 font-serif text-[1.25rem] font-medium italic leading-snug text-petroleo md:text-[1.35rem]">
+                {current.highlight}
+              </p>
+            )}
           </div>
         </div>
       </div>
@@ -100,12 +111,15 @@ function Perspectives() {
 function Uniqueness() {
   const { uniqueness } = useLang().c;
   return (
-    <section id="singularidade" className="section bg-areia">
+    <section id="singularidade" className="section bg-areia md:!min-h-[24rem]">
       <Sprig seed={12} palette={PAL_AREIA} className="-right-2 bottom-0 hidden h-[15rem] w-[10rem] xl:block" />
       <div className="container-x relative grid items-center gap-7 md:grid-cols-[0.85fr_1.15fr] md:gap-16">
         <div>
-          <h2 className="h2">{uniqueness.title}</h2>
+          <h2 className="h2 md:!text-[3.2rem]">{uniqueness.title}</h2>
           <Ornament className="mt-4" tone="text-petroleo" />
+          <p className="mt-6 max-w-[24ch] font-serif text-[1.6rem] font-normal italic leading-snug text-petroleo md:text-[1.9rem]">
+            {uniqueness.quote}
+          </p>
         </div>
         <div className="prose-d">
           {uniqueness.paragraphs.map((p) => (
@@ -119,19 +133,26 @@ function Uniqueness() {
 
 function Beyond() {
   const { beyond } = useLang().c;
+  // Título em duas linhas: "Para além do sofrimento:" / "uma vida com mais vitalidade e sentido"
+  const [t1, t2] = beyond.title.split(/:\s*/);
   return (
     <section id="vitalidade" className="section">
-      <Tree seed={17} palette={GHOST_MARFIM} stem="stroke-areia" className="-right-10 bottom-0 hidden h-[24rem] w-[17rem] md:block" />
       <div className="container-x relative">
-        <h2 className="h2 max-w-[24ch] md:!text-[2.6rem]">{beyond.title}</h2>
-        <Ornament className="mt-4" />
+        <h2 className="h2 md:!text-[2.6rem]">
+          {t1}:<br />
+          {t2}
+        </h2>
 
-        <div className="prose-d mt-7 md:mt-9 md:columns-2 md:gap-x-12 [&>p]:break-inside-avoid-column">
+        <div className="prose-d mt-6 md:mt-7 md:columns-2 md:gap-x-12 [&>p]:break-inside-avoid-column">
           {beyond.paragraphs.map((p) => (
             <p key={p}>{p}</p>
           ))}
-          <p className="font-serif text-[1.25rem] font-medium italic leading-snug">{beyond.highlight}</p>
         </div>
+
+        {/* Frase de destaque: fundo areia, sem nenhum outro elemento por perto (pedido dela em 04/12/2026) */}
+        <p className="mx-auto mt-8 max-w-[52rem] rounded-3xl bg-areia px-8 py-9 text-center font-serif text-[1.55rem] font-medium italic leading-snug text-petroleo md:mt-9 md:px-14 md:py-11 md:text-[2.1rem]">
+          {beyond.highlight}
+        </p>
       </div>
     </section>
   );

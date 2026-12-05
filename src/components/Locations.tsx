@@ -1,6 +1,5 @@
 import { useLang } from "../i18n";
 import { Ornament } from "./Decor";
-import { GHOST_MARFIM, Sprig } from "./Foliage";
 import { PinIcon, VideoIcon, WhatsAppIcon } from "./Icons";
 
 export default function Locations() {
@@ -8,12 +7,12 @@ export default function Locations() {
   const { clinic, locations, ui } = c;
   return (
     <section id="atendimento" className="section">
-      <Sprig seed={6} palette={GHOST_MARFIM} stem="stroke-areia" className="-left-4 bottom-0 hidden h-[14rem] w-[9.4rem] md:block" />
       <div className="container-x relative grid items-start gap-8 md:grid-cols-[1.05fr_0.95fr] md:gap-14">
         <div>
           <h2 className="h2 md:!text-[2.6rem]">{locations.title}</h2>
           <Ornament className="mt-4" tone="text-champagne" />
-          <p className="lead mt-4">{locations.intro}</p>
+          <p className="lead mt-4 !text-petroleo-escuro">{locations.intro}</p>
+          <p className="lead mt-3 !text-petroleo-escuro">{locations.intro2}</p>
 
           <ul className="mt-6 space-y-2">
             {locations.items.map((l) => (
@@ -37,8 +36,8 @@ export default function Locations() {
                       </a>
                     )}
                   </div>
-                  <p className="text-base text-petroleo">{l.address}</p>
-                  <p className="text-base text-petroleo">{l.detail}</p>
+                  <p className="text-[1.05rem] text-petroleo-escuro">{l.address}</p>
+                  {l.detail && <p className="text-[1.05rem] text-petroleo-escuro">{l.detail}</p>}
                 </div>
               </li>
             ))}
@@ -55,7 +54,7 @@ export default function Locations() {
             height={688}
           />
           <h3 className="mt-6 font-serif text-2xl font-medium text-petroleo">{locations.infoTitle}</h3>
-          <div className="prose-d mt-2 !text-base">
+          <div className="prose-d mt-2 !text-[1.05rem] !text-petroleo-escuro">
             {locations.info.map((p) => (
               <p key={p}>{p}</p>
             ))}

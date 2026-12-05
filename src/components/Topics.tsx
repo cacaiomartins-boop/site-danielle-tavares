@@ -48,6 +48,11 @@ export default function Topics() {
             </li>
           ))}
         </ul>
+
+        {/* Frase em destaque, centralizada, depois da lista (pedido dela em 04/12/2026) */}
+        <p className="mx-auto mt-8 max-w-[46rem] text-balance text-center font-serif text-[1.45rem] font-medium italic leading-snug text-petroleo md:mt-10 md:text-[1.85rem]">
+          {topics.highlight}
+        </p>
       </div>
     </section>
   );

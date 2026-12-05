@@ -6,8 +6,8 @@ export const en: Content = {
   clinic: {
     ...pt.clinic,
     title: "Psychologist, psychoanalyst and body psychotherapist",
-    whatsappMessage: "Hello, Danielle! I saw your website and would like to schedule an appointment.",
-    cta: "Book your appointment",
+    whatsappMessage: "Hello, Danielle! I saw your website and would like to schedule a session.",
+    cta: "Book your session",
   },
 
   nav: [
@@ -70,6 +70,8 @@ export const en: Content = {
           "In this context, emotional health is not just the absence of symptoms, but also the capacity to live creatively, to form meaningful relationships and to experience existence as something worth living.",
           "The therapeutic process seeks to foster emotional maturity, spontaneity, autonomy and the possibility of living more authentically, in closer contact with oneself, with one's feelings, desires and needs.",
         ],
+        // Frase em destaque (pedido dela em 04/12/2026)
+        highlight: "It is in the possibility of being truly who we are that life gains meaning and vitality.",
       },
       {
         name: "Bioenergetic Analysis",
@@ -77,43 +79,48 @@ export const en: Content = {
           "Developed by Alexander Lowen, Bioenergetic Analysis is a psychotherapeutic approach that understands body and psyche as inseparable dimensions of human experience.",
           "Our emotional history is also expressed in the body: in breathing, posture, muscle tension, movement, and in the way we make contact with ourselves and with others.",
           "Throughout life we develop forms of protection and adaptation that, although important at certain times, can limit our spontaneity, our emotional expression and our vitality.",
-          "Combining verbal exploration with body awareness, breathing and movement makes it possible to expand self-awareness, understand defensive patterns and experience new ways of expressing emotion and relating.",
+          "Combining verbal exploration with body awareness, breathing and movement fosters greater self-awareness, an understanding of defensive patterns and the discovery of new possibilities for emotional expression and relationships.",
           "Bioenergetic Analysis values the capacity to feel pleasure, to experience joy, to express feelings and to establish a more alive and genuine contact with one's own body.",
-          "The therapeutic work seeks to foster vitality, emotional freedom, autonomy and the possibility of living in a more vibrant, integrated and pleasurable way.",
         ],
+        // Frase em destaque (pedido dela em 04/12/2026)
+        highlight: "The therapeutic work seeks to foster vitality, emotional freedom, autonomy and the possibility of living in a more vibrant, integrated and pleasurable way.",
       },
       {
         name: "Biosynthesis",
         paragraphs: [
           "Developed by David Boadella, Biosynthesis is a body-oriented psychotherapeutic approach that integrates the dimensions of feeling, thinking and acting, considering the processes of human development from their origins.",
           "Its understanding of human experience takes into account the interaction between bodily, emotional and psychic processes, recognizing the influence of early experiences on the organization of personality and on the ways we make contact with the world.",
-          "One of the distinctive features of this approach is its appreciation of each person's inner resources, potentials and possibilities for development, without limiting the clinical view to conflicts, difficulties or symptoms.",
+          "One of the distinctive features of this approach is its appreciation of each person's inner resources and potentials, broadening the clinical view beyond conflicts, difficulties and symptoms.",
           "Through listening, body awareness, breathing and movement, the therapeutic work seeks to foster the integration of the different dimensions of human experience, respecting the uniqueness of each path.",
-          "Biosynthesis makes it possible to deepen contact with oneself, to recognize and develop inner resources, and to expand the capacity to respond creatively to the challenges of existence.",
-          "Its focus on human potential supports the building of more harmonious, spontaneous and meaningful ways of feeling, acting and being in the world.",
+          "Biosynthesis fosters a deeper contact with oneself, the development of inner resources and a greater capacity to respond creatively to the challenges of existence.",
         ],
+        // Frase em destaque (pedido dela em 04/12/2026)
+        highlight: "Its focus on human potential supports more harmonious, spontaneous and meaningful ways of feeling, thinking, acting and being in the world.",
       },
       {
         name: "Somatic Experiencing® — Somatic Experience",
         paragraphs: [
           "Developed by Peter Levine, Somatic Experience is an approach aimed at understanding and working with the effects of trauma, stress and the survival responses of the nervous system.",
           "Difficult, threatening or emotionally intense experiences can have repercussions that persist even after the situation that caused them has passed. These repercussions may show up as anxiety, hypervigilance, bodily tension, difficulty relaxing, a sense of insecurity or disconnection.",
-          "Somatic Experience proposes a gradual and careful work with bodily sensations, recognizing the body's physiological responses and valuing its capacity for self-regulation.",
+          "Somatic Experience proposes a gradual and careful work with bodily sensations, recognizing the body's physiological responses and valuing its inner resources and its capacity for self-regulation and recovery.",
           "The process respects each person's pace and limits, without requiring that traumatic experiences be relived intensely.",
-          "The work seeks to expand the nervous system's capacity for regulation, foster a sense of safety and develop greater flexibility in the face of stressful situations.",
-          "As self-regulation resources grow, new possibilities may emerge for experiencing calm, presence, connection, pleasure and openness to life.",
+          "The therapeutic work seeks to expand the nervous system's capacity for regulation, foster a sense of safety and develop greater flexibility in the face of stress.",
         ],
+        // Frase em destaque (pedido dela em 04/12/2026)
+        highlight: "As self-regulation resources grow, new possibilities open up for experiencing calm, presence, connection, pleasure and openness to life.",
       },
     ],
   },
 
   uniqueness: {
     title: "The uniqueness of each therapeutic process",
+    // Frase em itálico abaixo do título (pedido dela em 04/12/2026)
+    quote: "Each person is unique. So is their therapeutic path.",
     paragraphs: [
-      "The richness of these different perspectives lies in the possibility of understanding human experience in its complexity, recognizing that both suffering and each person's potentials are expressed in many ways and across different dimensions.",
-      "It is not about applying a predetermined set of techniques, but about placing the breadth of this knowledge at the service of a unique, attentive and sensitive listening.",
+      "The richness of these different perspectives lies in the possibility of understanding human experience in its complexity, recognizing that both suffering and each person's potentials are expressed in multiple dimensions.",
+      "More than applying techniques, it is about placing the breadth of this knowledge at the service of a unique, attentive and sensitive listening.",
       "Each therapeutic process is unique and is built in the relationship between therapist and patient, in a space of welcome, trust, respect and exploration.",
-      "Clinical interventions are chosen carefully, taking into account each person's needs, resources and moment in life.",
+      "Clinical interventions are carefully chosen, taking into account each person's needs, resources, pace and moment in life.",
     ],
   },
 
@@ -121,20 +128,21 @@ export const en: Content = {
     title: "Beyond suffering: a life with more vitality and meaning",
     paragraphs: [
       "I understand psychotherapy as a space not only for working through painful experiences, but also for transformation, development and the expansion of the possibilities of living.",
-      "My work seeks to foster an understanding of one's own history, more flexible emotional and relational patterns, and a greater capacity to feel pleasure, experience joy, form authentic bonds and make decisions more connected to one's own desires and needs.",
-      "Throughout the therapeutic process, it becomes possible to recognize forms of protection that, although necessary at certain moments of life, can restrict our freedom, our creativity and our vitality.",
+      "My work seeks to foster an understanding of one's own history, more flexible emotional and relational patterns, the capacity to experience pleasure and joy, form authentic bonds and make choices more connected to one's own desires and needs.",
+      "Throughout the therapeutic process, it becomes possible to recognize forms of protection that, although necessary at certain moments of life, can restrict our freedom, creativity and vitality.",
       "The aim is not to build a life without difficulties, but to develop resources to go through them without losing the capacity to feel, desire, create, love and enjoy existence.",
       "It is about expanding the possibilities of living, cultivating greater emotional freedom and developing a more sensitive, integrated and authentic relationship with oneself, with others and with the world.",
     ],
     highlight:
-      "More than relieving suffering, my work seeks to foster the building of a fuller, more vibrant life, lived with greater presence, freedom, lightness, pleasure and meaning.",
+      "More than relieving suffering, my work seeks to foster a life lived with greater presence, autonomy, lightness, vitality, pleasure and meaning.",
   },
 
   topics: {
     title: "When to seek psychotherapy?",
     intro: [
-      "You do not always have to be suffering to begin a therapeutic process. Psychotherapy can also arise from the wish to know yourself better, understand patterns that repeat, transform relationships and build a more authentic, lighter and more vibrant life.",
-      "My work welcomes different moments of life and emotional needs, respecting each person's uniqueness and pace.",
+      "You do not always have to be suffering to begin a therapeutic process.",
+      "Psychotherapy can also arise from the wish to know yourself more deeply, understand patterns that repeat, transform relationships and expand the possibilities of living with more authenticity, freedom, lightness and vitality.",
+      "My work welcomes different moments of life and emotional needs, respecting each person's uniqueness, history and pace.",
     ],
     listLead: "Among the issues that can be worked on are:",
     items: [
@@ -144,35 +152,35 @@ export const en: Content = {
       "Difficulties in romantic and family relationships",
       "Separations and couple conflicts",
       "Issues related to parenting and the relationship with children",
-      "Compulsions",
+      "Compulsions and repetitive behaviors",
+      "Self-esteem and difficulties with emotional regulation",
       "Grief and loss",
-      "Self-esteem and emotional instability",
-      "Life transitions",
+      "Life crises and transitions",
+      "Self-knowledge and personal development",
     ],
+    highlight:
+      "Psychotherapy is not limited to working through suffering. It is also a path to expanding our capacity to feel, create, love and live.",
   },
 
   locations: {
-    title: "Offices and ways of meeting",
+    title: "Where I see people",
     intro:
-      "I offer psychotherapy in person in Rio de Janeiro and online, in a setting of welcome, privacy and careful listening, respecting each person's uniqueness.",
+      "I see people in person at my offices in Leblon and Copacabana, in Rio de Janeiro, and also online, for people living in Brazil or abroad.",
+    intro2:
+      "In both formats, I offer a space of welcome, privacy and careful listening, respecting each person's uniqueness and needs.",
     items: [
-      { ...pt.locations.items[0], address: "Rua Jerônimo Monteiro, 73 – room 102", detail: "Leblon, Rio de Janeiro – RJ" },
-      {
-        ...pt.locations.items[1],
-        address: "Avenida Nossa Senhora de Copacabana, 613 – room 505",
-        detail: "Copacabana, Rio de Janeiro – RJ",
-      },
+      { ...pt.locations.items[0], address: "Rua Jerônimo Monteiro, 73 – room 102" },
+      { ...pt.locations.items[1], address: "Avenida Nossa Senhora de Copacabana, 613 – room 505" },
       {
         name: "Online sessions",
-        address: "Video sessions, in Portuguese and Spanish,",
-        detail: "for people living in Brazil or abroad.",
+        address: "Video sessions, in Portuguese and Spanish.",
+        detail: "",
         map: "",
       },
     ],
-    infoTitle: "About the sessions",
+    infoTitle: "Information and scheduling",
     info: [
-      "Private practice, by appointment.",
-      "For information on schedules, fees and payment methods, please contact me on WhatsApp.",
+      "Sessions are held by prior appointment. For information on availability, fees and payment methods, please contact me on WhatsApp.",
     ],
   },
 
@@ -186,82 +194,55 @@ export const en: Content = {
   },
 
   training: {
-    title: "Training and professional certifications",
+    title: "Training and professional path",
     intro: [
-      "My professional path is marked by continuous investment in training, clinical depth and dialogue with different psychotherapeutic approaches.",
-      "Over almost three decades of clinical experience, I have built a solid and integrative education, with national and international specializations and certifications that broaden my understanding of human complexity and enrich my practice as a psychologist, psychoanalyst, body psychotherapist, teacher and clinical supervisor.",
+      "My professional path is marked by a commitment to continuous training, clinical depth and dialogue between different psychotherapeutic perspectives.",
+      "Over almost three decades of clinical experience, I have built a solid and integrative education, bringing together national and international specializations and certifications.",
+      "The articulation between psychoanalysis and body psychotherapies broadens my understanding of human complexity and underpins my work as a psychologist, psychoanalyst, body psychotherapist, teacher and clinical supervisor.",
+    ],
+    highlights: [
+      { value: "30", label: "Almost three decades of clinical experience" },
+      { value: "4", label: "Integrated psychotherapeutic approaches" },
+      { value: "globe", label: "International training and work" },
     ],
     categories: [
       {
         label: "Academic education and specializations",
         items: [
-          {
-            title: "Postgraduate degree in Biosynthesis",
-            where: "Instituto Brasileiro de Biossíntese, affiliated with the International Institute for Biosynthesis, Switzerland",
-            years: "2020 to 2022",
-          },
+          { title: "Biosynthesis", where: "Instituto Brasileiro de Biossíntese", years: "2020–2022" },
           {
             title: "Postgraduate degree in Supervisor Training in Bioenergetic Therapy",
-            where: "Instituto de Análise Bioenergética de São Paulo (IABSP)",
-            years: "2019 to 2021",
+            where: "IABSP",
+            years: "2019–2021",
           },
           {
             title: "Postgraduate degree in Psychoanalytic Theory and Practice",
-            where: "CEPCOP, Universidade Santa Úrsula",
-            years: "2003 to 2004",
+            where: "CEPCOP · Universidade Santa Úrsula",
+            years: "2003–2004",
           },
-          {
-            title: "Bachelor's degree in Psychology",
-            where: "Universidade Santa Úrsula, Rio de Janeiro",
-            years: "1995 to 1999",
-          },
+          { title: "Bachelor's degree in Psychology", where: "Universidade Santa Úrsula · Rio de Janeiro", years: "1995–1999" },
         ] as TimelineItem[],
       },
       {
         label: "International certifications",
         items: [
+          { title: "Somatic Experiencing® Practitioner — SEP", where: "Somatic Experience", years: "2023–2024" },
           {
-            title: "Somatic Experiencing® Practitioner (SEP)",
-            where: "Associação Brasileira de Trauma (ABT), affiliated with Somatic Experiencing International, United States",
-            years: "2023 to 2024",
-          },
-          {
-            title: "Certified Bioenergetic Therapist (CBT)",
-            where: "International Institute for Bioenergetic Analysis (IIBA), Switzerland",
-            years: "2009 to 2014",
+            title: "Certified Bioenergetic Therapist — CBT",
+            where: "International Institute for Bioenergetic Analysis — IIBA",
+            years: "2009–2014",
           },
         ] as TimelineItem[],
       },
       {
-        label: "Teaching, supervision and work in professional training programs in Brazil and abroad",
+        label: "Teaching, supervision and international work",
         items: [
-          {
-            title: "Clinical supervisor and coordinator of Continuing Education and Supervisor Training",
-            where: "Instituto de Análise Bioenergética de São Paulo (IABSP)",
-            years: "Since 2021",
-          },
+          { title: "Teaching and clinical supervision" },
           {
             title: "Assistant in Somatic Experiencing® training programs",
-            where: "Groups in São Paulo, Vitória, Belo Horizonte, Salvador and Brasília",
+            where: "São Paulo, Vitória, Belo Horizonte, Salvador, Brasília and Spain",
           },
-          {
-            title: "Psychologist and clinical supervisor, one of the founders of the psychological care program",
-            where: "Pharmacy Department, UFRJ",
-            years: "2012 to 2025",
-          },
-          {
-            title: "Professor and supervisor of Psychology teaching",
-            where: "Universidade Santa Úrsula, supervising theses and sitting on examination boards",
-            years: "2003 to 2008",
-          },
-          {
-            title: "Teacher in preparatory courses for public-service exams",
-            where: "PSIU (2005 to 2009) and SPIO (2002 to 2005)",
-          },
-          {
-            title: "Lectures and professional training activities",
-            where: "Participation in the forum of the Círculo Psicanalítico do Rio de Janeiro (CPRJ)",
-          },
+          { title: "Work in professional training programs in Brazil and abroad" },
         ] as TimelineItem[],
       },
     ],

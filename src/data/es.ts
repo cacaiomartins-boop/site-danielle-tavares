@@ -6,8 +6,8 @@ export const es: Content = {
   clinic: {
     ...pt.clinic,
     title: "Psicóloga, psicoanalista y psicoterapeuta corporal",
-    whatsappMessage: "¡Hola, Danielle! Vi tu sitio web y me gustaría agendar una consulta.",
-    cta: "Agenda tu consulta",
+    whatsappMessage: "¡Hola, Danielle! Vi tu sitio web y me gustaría agendar una sesión.",
+    cta: "Agenda tu sesión",
   },
 
   nav: [
@@ -70,6 +70,8 @@ export const es: Content = {
           "En este contexto, la salud emocional no se restringe a la ausencia de síntomas, sino que implica también la capacidad de vivir creativamente, establecer relaciones significativas y experimentar la existencia como algo que vale la pena ser vivido.",
           "El proceso terapéutico busca favorecer la maduración emocional, la espontaneidad, la autonomía y la posibilidad de vivir de manera más auténtica, en mayor contacto consigo mismo, con sus sentimientos, deseos y necesidades.",
         ],
+        // Frase em destaque (pedido dela em 04/12/2026)
+        highlight: "Es en la posibilidad de ser verdaderamente quienes somos donde la vida cobra sentido y vitalidad.",
       },
       {
         name: "Análisis Bioenergético",
@@ -77,43 +79,48 @@ export const es: Content = {
           "Desarrollado por Alexander Lowen, el Análisis Bioenergético es un enfoque psicoterapéutico que comprende cuerpo y psiquismo como dimensiones indisociables de la experiencia humana.",
           "Nuestra historia emocional también se expresa en el cuerpo, en la respiración, en la postura, en las tensiones musculares, en los movimientos y en la manera en que establecemos contacto con nosotros mismos y con los demás.",
           "A lo largo de la vida desarrollamos formas de protección y adaptación que, aunque hayan sido importantes en determinados momentos, pueden limitar nuestra espontaneidad, nuestra expresión emocional y nuestra vitalidad.",
-          "La integración de la elaboración verbal con la percepción corporal, la respiración y el movimiento posibilita ampliar la conciencia de sí, comprender patrones defensivos y experimentar nuevas posibilidades de expresión emocional y de relación.",
+          "La integración de la elaboración verbal con la percepción corporal, la respiración y el movimiento favorece la ampliación de la conciencia de sí, la comprensión de los patrones defensivos y el descubrimiento de nuevas posibilidades de expresión emocional y de relación.",
           "El Análisis Bioenergético valora la capacidad de sentir placer, experimentar alegría, expresar sentimientos y establecer un contacto más vivo y genuino con el propio cuerpo.",
-          "El trabajo terapéutico busca favorecer la vitalidad, la libertad emocional, la autonomía y la posibilidad de vivir de manera más vibrante, integrada y placentera.",
         ],
+        // Frase em destaque (pedido dela em 04/12/2026)
+        highlight: "El trabajo terapéutico busca favorecer la vitalidad, la libertad emocional, la autonomía y la posibilidad de vivir de manera más vibrante, integrada y placentera.",
       },
       {
         name: "Biosíntesis",
         paragraphs: [
           "Desarrollada por David Boadella, la Biosíntesis es un enfoque psicoterapéutico corporal que integra las dimensiones del sentir, del pensar y del actuar, considerando los procesos de desarrollo humano desde sus orígenes.",
           "Su comprensión de la experiencia humana contempla la interacción entre los procesos corporales, emocionales y psíquicos, reconociendo la influencia de las experiencias tempranas en la organización de la personalidad y en las formas de establecer contacto con el mundo.",
-          "Una de las particularidades de este enfoque es la valoración de los recursos internos, de las potencialidades y de las posibilidades de desarrollo de cada persona, sin restringir la mirada clínica a los conflictos, a las dificultades o a los síntomas.",
-          "A través de la escucha, de la percepción corporal, de la respiración y del movimiento, el trabajo terapéutico busca favorecer la integración de las diferentes dimensiones de la experiencia humana, respetando la singularidad de cada trayectoria.",
-          "La Biosíntesis posibilita profundizar el contacto consigo mismo, reconocer y desarrollar recursos internos y ampliar la capacidad de responder creativamente a los desafíos de la existencia.",
-          "Su mirada hacia las potencialidades humanas favorece la construcción de formas más armoniosas, espontáneas y significativas de sentir, actuar y estar en el mundo.",
+          "Una de las particularidades de este enfoque es la valoración de los recursos internos y de las potencialidades de cada persona, ampliando la mirada clínica más allá de los conflictos, las dificultades y los síntomas.",
+          "A través de la escucha, la percepción corporal, la respiración y el movimiento, el trabajo terapéutico busca favorecer la integración de las diferentes dimensiones de la experiencia humana, respetando la singularidad de cada trayectoria.",
+          "La Biosíntesis favorece la profundización del contacto consigo mismo, el desarrollo de los recursos internos y la ampliación de la capacidad de responder creativamente a los desafíos de la existencia.",
         ],
+        // Frase em destaque (pedido dela em 04/12/2026)
+        highlight: "Su mirada hacia las potencialidades humanas favorece formas más armoniosas, espontáneas y significativas de sentir, pensar, actuar y estar en el mundo.",
       },
       {
         name: "Somatic Experiencing® — Experiencia Somática",
         paragraphs: [
           "Desarrollada por Peter Levine, la Experiencia Somática es un enfoque orientado a la comprensión y al trabajo con los efectos del trauma, del estrés y de las respuestas de supervivencia del sistema nervioso.",
           "Las experiencias difíciles, amenazantes o emocionalmente intensas pueden producir repercusiones que persisten incluso cuando la situación que las originó ya pasó. Estas repercusiones pueden manifestarse como ansiedad, hipervigilancia, tensión corporal, dificultad para relajarse, sensación de inseguridad o desconexión.",
-          "La Experiencia Somática propone un trabajo gradual y cuidadoso con las sensaciones corporales, reconociendo las respuestas fisiológicas del organismo y valorando su capacidad de autorregulación.",
+          "La Experiencia Somática propone un trabajo gradual y cuidadoso con las sensaciones corporales, reconociendo las respuestas fisiológicas del organismo y valorando sus recursos internos y su capacidad de autorregulación y recuperación.",
           "El proceso respeta el ritmo y los límites de cada persona, sin exigir que las experiencias traumáticas sean revividas de manera intensa.",
-          "El trabajo busca ampliar la capacidad de regulación del sistema nervioso, favorecer la sensación de seguridad y desarrollar mayor flexibilidad ante las situaciones de estrés.",
-          "A medida que se amplían los recursos de autorregulación, pueden surgir nuevas posibilidades de experimentar tranquilidad, presencia, conexión, placer y disponibilidad para la vida.",
+          "El trabajo terapéutico busca ampliar la capacidad de regulación del sistema nervioso, favorecer la sensación de seguridad y desarrollar mayor flexibilidad ante las situaciones de estrés.",
         ],
+        // Frase em destaque (pedido dela em 04/12/2026)
+        highlight: "A medida que se amplían los recursos de autorregulación, se abren nuevas posibilidades de experimentar tranquilidad, presencia, conexión, placer y disponibilidad para la vida.",
       },
     ],
   },
 
   uniqueness: {
     title: "La singularidad de cada proceso terapéutico",
+    // Frase em itálico abaixo do título (pedido dela em 04/12/2026)
+    quote: "Cada persona es única. Su camino terapéutico también.",
     paragraphs: [
-      "La riqueza de estas diferentes perspectivas está en la posibilidad de comprender la experiencia humana en su complejidad, reconociendo que tanto el sufrimiento como las potencialidades de cada persona se expresan de múltiples formas y en diferentes dimensiones.",
-      "No se trata de aplicar un conjunto predeterminado de técnicas, sino de poner la amplitud de ese conocimiento al servicio de una escucha singular, atenta y sensible.",
+      "La riqueza de estas diferentes perspectivas está en la posibilidad de comprender la experiencia humana en su complejidad, reconociendo que tanto el sufrimiento como las potencialidades de cada persona se expresan en múltiples dimensiones.",
+      "Más que aplicar técnicas, se trata de poner la amplitud de ese conocimiento al servicio de una escucha singular, atenta y sensible.",
       "Cada proceso terapéutico es único y se construye en la relación entre terapeuta y paciente, en un espacio de acogida, confianza, respeto y elaboración.",
-      "La elección de las intervenciones clínicas se realiza de manera cuidadosa, considerando las necesidades, los recursos y el momento de vida de cada persona.",
+      "Las intervenciones clínicas se eligen con cuidado, considerando las necesidades, los recursos, el ritmo y el momento de vida de cada persona.",
     ],
   },
 
@@ -121,20 +128,21 @@ export const es: Content = {
     title: "Más allá del sufrimiento: una vida con más vitalidad y sentido",
     paragraphs: [
       "Comprendo la psicoterapia como un espacio no solo de elaboración de las experiencias dolorosas, sino también de transformación, desarrollo y expansión de las posibilidades de vivir.",
-      "Mi trabajo busca favorecer la comprensión de la propia historia, la flexibilización de patrones emocionales y relacionales y la ampliación de la capacidad de sentir placer, experimentar alegría, establecer vínculos auténticos y tomar decisiones más conectadas con los propios deseos y necesidades.",
-      "A lo largo del proceso terapéutico, se hace posible reconocer formas de protección que, aunque hayan sido necesarias en determinados momentos de la vida, pueden restringir nuestra libertad, nuestra creatividad y nuestra vitalidad.",
+      "Mi trabajo busca favorecer la comprensión de la propia historia, la flexibilización de patrones emocionales y relacionales, la capacidad de experimentar placer y alegría, establecer vínculos auténticos y tomar decisiones más conectadas con los propios deseos y necesidades.",
+      "A lo largo del proceso terapéutico, se hace posible reconocer formas de protección que, aunque hayan sido necesarias en determinados momentos de la vida, pueden restringir nuestra libertad, creatividad y vitalidad.",
       "La propuesta no es construir una vida sin dificultades, sino desarrollar recursos para atravesarlas sin perder la capacidad de sentir, desear, crear, amar y disfrutar de la existencia.",
       "Se trata de ampliar las posibilidades de vivir, cultivar mayor libertad emocional y desarrollar una relación más sensible, integrada y auténtica consigo mismo, con los demás y con el mundo.",
     ],
     highlight:
-      "Más que aliviar el sufrimiento, mi trabajo busca favorecer la construcción de una vida más plena y vibrante, vivida con mayor presencia, libertad, ligereza, placer y sentido.",
+      "Más que aliviar el sufrimiento, mi trabajo busca favorecer una vida vivida con mayor presencia, autonomía, ligereza, vitalidad, placer y sentido.",
   },
 
   topics: {
     title: "¿Cuándo buscar psicoterapia?",
     intro: [
-      "No siempre es necesario estar sufriendo para iniciar un proceso terapéutico. La psicoterapia también puede nacer del deseo de conocerse mejor, comprender patrones que se repiten, transformar relaciones y construir una vida más auténtica, ligera y vibrante.",
-      "Mi trabajo acoge diferentes momentos de la vida y necesidades emocionales, respetando la singularidad y el ritmo de cada persona.",
+      "No siempre es necesario estar sufriendo para iniciar un proceso terapéutico.",
+      "La psicoterapia también puede nacer del deseo de conocerse más profundamente, comprender patrones que se repiten, transformar relaciones y ampliar las posibilidades de vivir con más autenticidad, libertad, ligereza y vitalidad.",
+      "Mi trabajo acoge diferentes momentos de la vida y necesidades emocionales, respetando la singularidad, la historia y el ritmo de cada persona.",
     ],
     listLead: "Entre las cuestiones que pueden trabajarse, están:",
     items: [
@@ -144,35 +152,35 @@ export const es: Content = {
       "Dificultades en las relaciones afectivas y familiares",
       "Separaciones y conflictos de pareja",
       "Cuestiones relacionadas con la crianza y la relación con los hijos",
-      "Compulsiones",
+      "Compulsiones y comportamientos repetitivos",
+      "Autoestima y dificultades de regulación emocional",
       "Duelo y pérdidas",
-      "Autoestima e inestabilidad emocional",
-      "Transiciones de vida",
+      "Crisis y transiciones de vida",
+      "Autoconocimiento y desarrollo personal",
     ],
+    highlight:
+      "La psicoterapia no se limita a la elaboración del sufrimiento. Es también un camino de ampliación de la capacidad de sentir, crear, amar y vivir.",
   },
 
   locations: {
-    title: "Consultorios y modalidades de atención",
+    title: "Espacio de atención",
     intro:
-      "Ofrezco atención psicoterapéutica presencial en Río de Janeiro y online, en un ambiente de acogida, privacidad y escucha cuidadosa, respetando la singularidad de cada persona.",
+      "Realizo atenciones presenciales en mis consultorios en Leblon y en Copacabana, en Río de Janeiro, y también en la modalidad online, para personas que residen en Brasil o en el exterior.",
+    intro2:
+      "En ambas modalidades, ofrezco un espacio de acogida, privacidad y escucha cuidadosa, respetando la singularidad y las necesidades de cada persona.",
     items: [
-      { ...pt.locations.items[0], address: "Rua Jerônimo Monteiro, 73 – sala 102", detail: "Leblon, Río de Janeiro – RJ" },
-      {
-        ...pt.locations.items[1],
-        address: "Avenida Nossa Senhora de Copacabana, 613 – sala 505",
-        detail: "Copacabana, Río de Janeiro – RJ",
-      },
+      { ...pt.locations.items[0] },
+      { ...pt.locations.items[1] },
       {
         name: "Atención online",
-        address: "Sesiones por videollamada, en portugués y español,",
-        detail: "para personas que residen en Brasil o en el exterior.",
+        address: "Sesiones por videollamada, en portugués y español.",
+        detail: "",
         map: "",
       },
     ],
-    infoTitle: "Información sobre la atención",
+    infoTitle: "Información y cita",
     info: [
-      "Atención particular, previa cita.",
-      "Para información sobre horarios, honorarios y formas de pago, comunícate por WhatsApp.",
+      "Las atenciones se realizan previa cita. Para información sobre disponibilidad, honorarios y formas de pago, comunícate por WhatsApp.",
     ],
   },
 
@@ -186,82 +194,55 @@ export const es: Content = {
   },
 
   training: {
-    title: "Formación y certificaciones profesionales",
+    title: "Formación y trayectoria profesional",
     intro: [
-      "Mi trayectoria profesional está marcada por la inversión continua en formación, profundización clínica e interlocución con diferentes enfoques psicoterapéuticos.",
-      "A lo largo de casi tres décadas de experiencia clínica, construí una formación sólida e integrativa, con especializaciones y certificaciones nacionales e internacionales que amplían mi comprensión de la complejidad humana y enriquecen mi práctica como psicóloga, psicoanalista, psicoterapeuta corporal, docente y supervisora clínica.",
+      "Mi trayectoria profesional está marcada por el compromiso con la formación continua, la profundización clínica y el diálogo entre diferentes perspectivas psicoterapéuticas.",
+      "A lo largo de casi tres décadas de experiencia clínica, construí una formación sólida e integrativa, reuniendo especializaciones y certificaciones nacionales e internacionales.",
+      "La articulación entre psicoanálisis y psicoterapias corporales amplía mi comprensión de la complejidad humana y fundamenta mi labor como psicóloga, psicoanalista, psicoterapeuta corporal, docente y supervisora clínica.",
+    ],
+    highlights: [
+      { value: "30", label: "Casi tres décadas de experiencia clínica" },
+      { value: "4", label: "Enfoques psicoterapéuticos integrados" },
+      { value: "globe", label: "Formación y actuación internacional" },
     ],
     categories: [
       {
         label: "Formación académica y especializaciones",
         items: [
-          {
-            title: "Posgrado en Biosíntesis",
-            where: "Instituto Brasileiro de Biossíntese, vinculado al International Institute for Biosynthesis, Suiza",
-            years: "2020 a 2022",
-          },
+          { title: "Biosíntesis", where: "Instituto Brasileiro de Biossíntese", years: "2020–2022" },
           {
             title: "Posgrado en Formación de Supervisores en Terapia Bioenergética",
-            where: "Instituto de Análise Bioenergética de São Paulo (IABSP)",
-            years: "2019 a 2021",
+            where: "IABSP",
+            years: "2019–2021",
           },
           {
             title: "Posgrado en Teoría y Práctica Psicoanalítica",
-            where: "CEPCOP, Universidade Santa Úrsula",
-            years: "2003 a 2004",
+            where: "CEPCOP · Universidade Santa Úrsula",
+            years: "2003–2004",
           },
-          {
-            title: "Licenciatura en Psicología",
-            where: "Universidade Santa Úrsula, Río de Janeiro",
-            years: "1995 a 1999",
-          },
+          { title: "Licenciatura en Psicología", where: "Universidade Santa Úrsula · Río de Janeiro", years: "1995–1999" },
         ] as TimelineItem[],
       },
       {
         label: "Certificaciones internacionales",
         items: [
+          { title: "Somatic Experiencing® Practitioner — SEP", where: "Experiencia Somática", years: "2023–2024" },
           {
-            title: "Somatic Experiencing® Practitioner (SEP)",
-            where: "Associação Brasileira de Trauma (ABT), vinculada a Somatic Experiencing International, Estados Unidos",
-            years: "2023 a 2024",
-          },
-          {
-            title: "Certified Bioenergetic Therapist (CBT)",
-            where: "International Institute for Bioenergetic Analysis (IIBA), Suiza",
-            years: "2009 a 2014",
+            title: "Certified Bioenergetic Therapist — CBT",
+            where: "International Institute for Bioenergetic Analysis — IIBA",
+            years: "2009–2014",
           },
         ] as TimelineItem[],
       },
       {
-        label: "Docencia, supervisión y actuación en formaciones profesionales en Brasil y en el exterior",
+        label: "Docencia, supervisión y actuación internacional",
         items: [
-          {
-            title: "Supervisora clínica y coordinadora de Educación Continua y Formación de Supervisores",
-            where: "Instituto de Análise Bioenergética de São Paulo (IABSP)",
-            years: "Desde 2021",
-          },
+          { title: "Docencia y supervisión clínica" },
           {
             title: "Asistente en formaciones de Somatic Experiencing®",
-            where: "Grupos en São Paulo, Vitória, Belo Horizonte, Salvador y Brasilia",
+            where: "São Paulo, Vitória, Belo Horizonte, Salvador, Brasilia y España",
           },
-          {
-            title: "Psicóloga y supervisora clínica, una de las fundadoras del programa de atención psicológica",
-            where: "Departamento de Farmacia de la UFRJ",
-            years: "2012 a 2025",
-          },
-          {
-            title: "Profesora y supervisora de enseñanza de Psicología",
-            where: "Universidade Santa Úrsula, con orientación de monografías y participación en tribunales",
-            years: "2003 a 2008",
-          },
-          {
-            title: "Profesora en cursos preparatorios para oposiciones públicas",
-            where: "PSIU (2005 a 2009) y SPIO (2002 a 2005)",
-          },
-          {
-            title: "Charlas y actividades de formación profesional",
-            where: "Participación en el foro del Círculo Psicanalítico do Rio de Janeiro (CPRJ)",
-          },
+          { title: "Actuación en formaciones profesionales en Brasil y en el exterior" },
         ] as TimelineItem[],
       },
     ],
