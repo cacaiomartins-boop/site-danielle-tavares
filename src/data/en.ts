@@ -217,7 +217,7 @@ export const en: Content = {
           "A path of continuing education that integrates Psychology, Psychoanalysis and Body Psychotherapies, broadening the understanding of the complexity of human experience.",
         items: [
           {
-            title: "Postgraduate degree in Supervisor Training in Bioenergetic Therapy",
+            title: "Supervisor Training in Bioenergetic Therapy",
             where: "IABSP",
             years: "2019–2021",
           },

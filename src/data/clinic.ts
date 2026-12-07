@@ -269,7 +269,7 @@ export const training = {
         "Uma trajetória de formação continuada que integra Psicologia, Psicanálise e Psicoterapias Corporais, ampliando a compreensão da complexidade da experiência humana.",
       items: [
         {
-          title: "Pós-graduação em Formação de Supervisores em Terapia Bioenergética",
+          title: "Formação de Supervisores em Terapia Bioenergética",
           where: "IABSP",
           years: "2019–2021",
         },
