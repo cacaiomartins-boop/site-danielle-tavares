@@ -15,14 +15,14 @@ export default function Header() {
         <a href="#topo" className="flex items-center gap-3 text-marfim">
           <LeafMark className="hidden h-9 w-6 text-marfim sm:block" />
           <span className="block">
-            <span className="block font-serif text-[1.55rem] font-semibold leading-none md:text-[2rem]">{clinic.shortName}</span>
-            <span className="mt-1.5 block text-[0.66rem] leading-snug tracking-wide sm:text-[0.72rem] md:text-[0.78rem]">
+            <span className="block whitespace-nowrap font-serif text-[1.35rem] font-semibold leading-none sm:text-[1.55rem] md:text-[2rem]">{clinic.shortName}</span>
+            <span className="mt-1.5 block text-[0.7rem] leading-snug tracking-wide sm:text-[0.72rem] md:text-[0.78rem]">
               {clinic.title} <span className="whitespace-nowrap">· {clinic.crp}</span>
             </span>
           </span>
         </a>
 
-        <nav className="hidden items-center gap-7 xl:flex" aria-label={ui.navLabel}>
+        <nav className="hidden items-center gap-5 xl:flex" aria-label={ui.navLabel}>
           {nav.map((l) => (
             <a key={l.href} href={l.href} className="text-base font-medium text-marfim transition-colors duration-150 hover:text-areia">
               {l.label}

@@ -28,7 +28,8 @@ function initial(): Lang {
 type Ctx = { lang: Lang; setLang: (l: Lang) => void; c: Content; wa: () => string };
 const LangContext = createContext<Ctx | null>(null);
 
-export function LangProvider({ children }: { children: ReactNode }) {
+// pageMeta={false}: a página cuida do próprio título (Política de Privacidade)
+export function LangProvider({ children, pageMeta = true }: { children: ReactNode; pageMeta?: boolean }) {
   const [lang, setLangState] = useState<Lang>(initial);
   const c = DICT[lang];
 
@@ -44,11 +45,12 @@ export function LangProvider({ children }: { children: ReactNode }) {
   // Idioma da página, título e descrição acompanham a escolha
   useEffect(() => {
     document.documentElement.lang = c.ui.htmlLang;
+    if (!pageMeta) return;
     document.title = c.ui.pageTitle;
     document.querySelector('meta[name="description"]')?.setAttribute("content", c.ui.pageDescription);
     document.querySelector('meta[property="og:title"]')?.setAttribute("content", c.ui.pageTitle);
     document.querySelector('meta[property="og:description"]')?.setAttribute("content", c.ui.pageDescription);
-  }, [c]);
+  }, [c, pageMeta]);
 
   const value = useMemo<Ctx>(() => ({ lang, setLang, c, wa: () => whatsappUrl(c.clinic.whatsappMessage) }), [lang, setLang, c]);
   return <LangContext.Provider value={value}>{children}</LangContext.Provider>;

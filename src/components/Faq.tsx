@@ -30,7 +30,11 @@ export default function Faq() {
                   aria-hidden="true"
                 />
               </summary>
-              <p className="mt-1 max-w-[62ch] text-base leading-relaxed text-petroleo">{f.a}</p>
+              <div className="mt-2 max-w-[62ch] space-y-3 pb-2 text-base leading-relaxed text-petroleo-escuro">
+                {f.a.map((p) => (
+                  <p key={p}>{p}</p>
+                ))}
+              </div>
             </details>
           ))}
         </div>

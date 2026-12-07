@@ -6,8 +6,8 @@ export const en: Content = {
   clinic: {
     ...pt.clinic,
     title: "Psychologist, psychoanalyst and body psychotherapist",
-    whatsappMessage: "Hello, Danielle! I saw your website and would like to schedule a session.",
-    cta: "Book your session",
+    whatsappMessage: "Hello, Danielle! I saw your website and would like to schedule my first session.",
+    cta: "Book your first session",
   },
 
   nav: [
@@ -187,10 +187,15 @@ export const en: Content = {
   mapSection: {
     title: "Places of care",
     intro:
-      "Carefully prepared spaces that offer welcome, comfort, privacy and safety to the therapeutic process.",
-    locate: "See where the offices are and find the most convenient option for you.",
-    online: "I also see people online.",
+      "Spaces carefully designed to offer welcome, comfort, privacy and safety, supporting the therapeutic bond and the encounter with oneself.",
+    intro2:
+      "I see people in person at two offices, in Leblon and Copacabana, in Rio de Janeiro, as well as online, which allows the therapeutic process to continue regardless of where you are.",
     places: pt.mapSection.places,
+    online: {
+      "name": "Online",
+      "title": "Online sessions",
+      "text": "Video call sessions for people living in Brazil and abroad, preserving the quality of listening, the bond, privacy and professional confidentiality."
+    },
   },
 
   training: {
@@ -208,8 +213,9 @@ export const en: Content = {
     categories: [
       {
         label: "Academic education and specializations",
+        summary:
+          "A path of continuing education that integrates Psychology, Psychoanalysis and Body Psychotherapies, broadening the understanding of the complexity of human experience.",
         items: [
-          { title: "Biosynthesis", where: "Instituto Brasileiro de Biossíntese", years: "2020–2022" },
           {
             title: "Postgraduate degree in Supervisor Training in Bioenergetic Therapy",
             where: "IABSP",
@@ -225,8 +231,15 @@ export const en: Content = {
       },
       {
         label: "International certifications",
+        summary:
+          "International certifications in Bioenergetic Analysis and Somatic Experiencing®, associated with leading institutions in Switzerland and the United States.",
         items: [
           { title: "Somatic Experiencing® Practitioner — SEP", where: "Somatic Experience", years: "2023–2024" },
+          {
+            title: "Biosynthesis",
+            where: "Instituto Brasileiro de Biossíntese, affiliated with the International Institute for Biosynthesis – Switzerland",
+            years: "2020–2022",
+          },
           {
             title: "Certified Bioenergetic Therapist — CBT",
             where: "International Institute for Bioenergetic Analysis — IIBA",
@@ -236,60 +249,142 @@ export const en: Content = {
       },
       {
         label: "Teaching, supervision and international work",
+        summary:
+          "A path also dedicated to training psychotherapists, clinical supervision, the coordination of continuing education programs and participation in national and international training teams.",
         items: [
-          { title: "Teaching and clinical supervision" },
           {
-            title: "Assistant in Somatic Experiencing® training programs",
-            where: "São Paulo, Vitória, Belo Horizonte, Salvador, Brasília and Spain",
+            title: "Instituto de Análise Bioenergética de São Paulo (IABSP)",
+            years: "2021 – present",
+            lines: [
+              "Clinical supervisor.",
+              "Coordinator of Continuing Education.",
+              "Coordinator of the Supervisor Training in Bioenergetic Analysis.",
+            ],
           },
-          { title: "Work in professional training programs in Brazil and abroad" },
+          {
+            title: "Federal University of Rio de Janeiro (UFRJ)",
+            years: "2012–2025",
+            lines: [
+              "Clinical supervisor.",
+              "Co-founder of the psychological care program of the Pharmacy Department.",
+              "Supervision of professionals and follow-up of clinical cases.",
+            ],
+          },
+          {
+            title: "Universidade Santa Úrsula (USU)",
+            years: "2003–2008",
+            lines: [
+              "Professor and supervisor of Psychology teaching.",
+              "Advisor of academic papers.",
+              "Member of thesis examination boards.",
+            ],
+          },
+          {
+            title: "Somatic Experiencing® – Professional training",
+            lines: [
+              "Assistant in Somatic Experiencing® professional training programs.",
+              "Member of training teams in São Paulo, Vitória, Belo Horizonte, Salvador and Brasília.",
+              "Support for experiential practices and integration of theory into clinical practice.",
+            ],
+          },
+          {
+            title: "Clinical supervision and professional training",
+            lines: [
+              "Clinical supervision in Psychoanalysis and Bioenergetic Analysis.",
+              "Teaching, lectures and professional training activities.",
+              "Supervisor training and follow-up of therapists' clinical development.",
+            ],
+          },
+          {
+            title: "International work",
+            lines: [
+              "Spain – Barcelona: assistant in Somatic Experiencing® training.",
+              "Peru – Lima: assistant in Somatic Experiencing® training programs (scheduled for August 2027).",
+            ],
+          },
         ] as TimelineItem[],
       },
     ],
   },
 
   faq: {
-    title: "Frequently asked questions",
-    intro: "The most common questions before a first conversation.",
-    items: [
+    "title": "Frequently asked questions",
+    "intro": "Starting a therapeutic process can raise questions. Here I answer some that may help you take this first step.",
+    "items": [
       {
-        q: "What is the first conversation like?",
-        a: "You message me on WhatsApp and we agree on a time. In the first session we talk about what brought you here and how therapy can help. There is no commitment to continue.",
+        "q": "How do I know if psychotherapy is right for me?",
+        "a": [
+          "Psychotherapy is suited both to those going through emotional suffering, anxiety, difficulties in relationships, losses or major life transitions, and to those who wish to deepen self-knowledge and build a healthier relationship with themselves and others.",
+          "Psychological suffering is not always expressed in words or clearly identifiable emotions. It often shows in the body as well, through muscle tension, recurring pain, sleep changes, persistent tiredness, breathing difficulties or digestive discomfort. These symptoms may be related to emotional experiences, stress and difficulties in self-regulation, which does not rule out the importance of medical assessment."
+        ]
       },
       {
-        q: "Can therapy be online?",
-        a: "Yes. I see people by video call, with the same care and confidentiality as in the office, in Portuguese and Spanish. All you need is a private place and a good connection.",
+        "q": "What is the first session like?",
+        "a": [
+          "The first meeting is a space for listening and welcome, where we can talk about what led you to seek psychotherapy, get to know some of your story and understand what you need at this point in life.",
+          "It is also a chance to learn how I work, clear up questions and notice how you feel in this meeting. Building a bond of trust is a fundamental part of the therapeutic process."
+        ]
       },
       {
-        q: "How do schedules and fees work?",
-        a: "Sessions are private, by appointment. For information on schedules, fees and payment methods, please contact me on WhatsApp.",
+        "q": "How are Psychoanalysis and body approaches integrated?",
+        "a": [
+          "Body psychotherapy starts from the understanding that body and psyche are inseparable dimensions of human experience. Our stories, emotions and relationships are expressed not only in words, but also in breathing, posture, muscle tension and bodily sensations.",
+          "In my clinical practice I integrate psychoanalytic listening with the resources of Bioenergetic Analysis, Biosynthesis and Somatic Experiencing®, broadening the possibilities of understanding and working through emotional experiences.",
+          "This integration supports body awareness, the capacity for self-regulation and a more spontaneous, creative and vital relationship with life. All the work respects each person's limits, pace and uniqueness."
+        ]
       },
       {
-        q: "What is body psychotherapy?",
-        a: "It is a psychotherapy that, besides conversation, pays attention to the body: breathing, tension, posture and sensations. It is introduced according to your process, with no physical skill required.",
+        "q": "Is online psychotherapy possible?",
+        "a": [
+          "Yes. Besides in-person sessions at the Leblon and Copacabana offices, I see people online who live in Brazil and abroad, subject to the applicable professional conditions.",
+          "Online sessions allow the therapeutic process to continue regardless of distance, preserving the quality of listening, the bond, privacy and professional confidentiality."
+        ]
       },
       {
-        q: "Who do you see?",
-        a: "Children, adolescents and adults, in individual psychotherapy, in Portuguese or Spanish. I also offer parent guidance and support family and relational issues.",
+        "q": "Who is the care intended for?",
+        "a": [
+          "My clinical work is mainly directed at young people and adults going through emotional suffering, crises, losses, separations, family and couple conflicts, difficulties in relationships or major life transitions.",
+          "I also see people who, even without a specific crisis, wish to deepen self-knowledge, understand their emotional and relational patterns, expand their inner resources and build a more authentic, lighter and more vibrant life.",
+          "Psychotherapy does not need to begin only when something is wrong. It can also be a path of maturing, personal growth and widening the possibilities of living."
+        ]
       },
       {
-        q: "Do you offer clinical supervision?",
-        a: "Yes. I supervise psychologists and therapists, in training and in practice, in Psychoanalysis and Bioenergetic Analysis. To arrange it, message me on WhatsApp.",
+        "q": "How often are the sessions?",
+        "a": [
+          "Sessions are usually weekly, which supports the continuity of the therapeutic process, deeper work on the issues and the building of the bond.",
+          "The frequency may vary, however, according to individual needs, the moment in life and the particularities of each process. It is decided together, respecting each person's uniqueness and clinical needs."
+        ]
       },
-    ],
+      {
+        "q": "How do appointments and fees work?",
+        "a": [
+          "Sessions are by appointment, at times agreed individually. Their frequency is set considering each person's needs and the particularities of their therapeutic process.",
+          "Information on available times, fees and payment methods is given at the first contact, on WhatsApp."
+        ]
+      },
+      {
+        "q": "Do you offer clinical supervision to professionals?",
+        "a": [
+          "Yes. I offer individual clinical supervision to psychologists and psychotherapists, both in training and experienced professionals who wish to deepen and broaden their clinical practice.",
+          "My approach to supervision brings together theoretical reflection, understanding of psychological and bodily processes, discussion of clinical cases and attention to the therapeutic relationship.",
+          "I aim to offer a space for dialogue, exchange and professional development that helps build a clinical thinking of one's own: consistent, sensitive and creative."
+        ]
+      }
+    ]
   },
 
   cta: {
-    title: "A first step toward yourself",
-    paragraphs: [
-      "Starting a psychotherapeutic process means opening space for new possibilities of living, feeling and relating.",
-      "Get in touch to clear up your questions and schedule your first session.",
+    "title": "A first step toward yourself",
+    "paragraphs": [
+      "Starting a psychotherapeutic process means opening space for new possibilities of feeling, thinking, acting and relating.",
+      "A path of reconnecting with yourself, of transformation and of building a life with more freedom, lightness and vitality.",
+      "Get in touch to clear up your questions and schedule your first session."
     ],
-    places: "In-person sessions in Leblon and Copacabana, in Rio de Janeiro, and online.",
+    "places": "In-person sessions in Leblon and Copacabana, in Rio de Janeiro, and online sessions."
   },
 
   emergency: {
-    title: "If you need help now",
+    title: "In urgent situations",
     emotional: "Emotional support: CVV is available 24 hours by phone at 188, free of charge (in Brazil).",
     urgent: "Medical emergencies or immediate risk to life: call SAMU, 192 (in Brazil).",
   },
@@ -307,7 +402,6 @@ export const en: Content = {
     summaryLabel: "Summary",
     whatsappFloat: "Message on WhatsApp",
     seeOnMap: "See on map",
-    openMaps: "Open in Google Maps",
     mapOf: "Map of the office in",
     facadeAlt: "Facade of the office building in Leblon, Rio de Janeiro",
     tabsOffices: "Offices",
@@ -316,5 +410,15 @@ export const en: Content = {
     placesLine: "Leblon · Copacabana · Online",
     whatsappWord: "WhatsApp",
     doctoraliaProfile: "Doctoralia profile",
+    directions: "Get directions",
+    showMap: "Show map",
+    hideMap: "Hide map",
+    mapNotice: "The map is loaded from Google, which may use cookies.",
+    details: "See details",
+    hideDetails: "Hide details",
+    contact: "Contact",
+    instagram: "Instagram",
+    privacy: "Privacy Policy",
+    backHome: "Back to the site",
   },
 };

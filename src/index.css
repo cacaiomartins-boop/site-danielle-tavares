@@ -21,6 +21,7 @@ body {
 }
 
 html {
+  font-size: 106.25%; /* celular: letra um pouco maior (pedido dela em 05/12) */
   scroll-padding-top: 5rem;
 }
 
@@ -33,7 +34,7 @@ html[data-intro="on"] {
    encolhe o site inteiro na mesma proporção. No celular fica 100%. */
 @media (min-width: 768px) {
   html {
-    font-size: 86%;
+    font-size: 92%;
   }
 }
 

@@ -6,8 +6,8 @@ export const es: Content = {
   clinic: {
     ...pt.clinic,
     title: "Psicóloga, psicoanalista y psicoterapeuta corporal",
-    whatsappMessage: "¡Hola, Danielle! Vi tu sitio web y me gustaría agendar una sesión.",
-    cta: "Agenda tu sesión",
+    whatsappMessage: "¡Hola, Danielle! Vi tu sitio web y me gustaría agendar mi primera sesión.",
+    cta: "Agenda tu primera sesión",
   },
 
   nav: [
@@ -187,10 +187,15 @@ export const es: Content = {
   mapSection: {
     title: "Espacios de atención",
     intro:
-      "Ambientes cuidadosamente preparados para ofrecer acogida, comodidad, privacidad y seguridad al proceso terapéutico.",
-    locate: "Conoce la ubicación de los consultorios y encuentra la opción más conveniente para ti.",
-    online: "También realizo atención online.",
+      "Ambientes cuidadosamente concebidos para brindar acogida, comodidad, privacidad y seguridad, favoreciendo la construcción del vínculo terapéutico y el encuentro consigo mismo.",
+    intro2:
+      "Atiendo presencialmente en dos consultorios, en Leblon y Copacabana, en Río de Janeiro, además de la atención online, que permite la continuidad del proceso terapéutico independientemente de la ubicación geográfica.",
     places: pt.mapSection.places,
+    online: {
+      "name": "Online",
+      "title": "Atención online",
+      "text": "Sesiones por videollamada para personas que residen en Brasil y en el exterior, preservando la calidad de la escucha, el vínculo, la privacidad y el secreto profesional."
+    },
   },
 
   training: {
@@ -208,8 +213,9 @@ export const es: Content = {
     categories: [
       {
         label: "Formación académica y especializaciones",
+        summary:
+          "Una trayectoria de formación continua que integra Psicología, Psicoanálisis y Psicoterapias Corporales, ampliando la comprensión de la complejidad de la experiencia humana.",
         items: [
-          { title: "Biosíntesis", where: "Instituto Brasileiro de Biossíntese", years: "2020–2022" },
           {
             title: "Posgrado en Formación de Supervisores en Terapia Bioenergética",
             where: "IABSP",
@@ -225,8 +231,15 @@ export const es: Content = {
       },
       {
         label: "Certificaciones internacionales",
+        summary:
+          "Certificaciones internacionales en Análisis Bioenergético y Somatic Experiencing®, asociadas a instituciones de referencia en Suiza y Estados Unidos.",
         items: [
           { title: "Somatic Experiencing® Practitioner — SEP", where: "Experiencia Somática", years: "2023–2024" },
+          {
+            title: "Biosíntesis",
+            where: "Instituto Brasileiro de Biossíntese, vinculado al International Institute for Biosynthesis – Suiza",
+            years: "2020–2022",
+          },
           {
             title: "Certified Bioenergetic Therapist — CBT",
             where: "International Institute for Bioenergetic Analysis — IIBA",
@@ -236,60 +249,142 @@ export const es: Content = {
       },
       {
         label: "Docencia, supervisión y actuación internacional",
+        summary:
+          "Una trayectoria dedicada también a la formación de psicoterapeutas, a la supervisión clínica, a la coordinación de programas de educación continua y a la participación en equipos de formación nacionales e internacionales.",
         items: [
-          { title: "Docencia y supervisión clínica" },
           {
-            title: "Asistente en formaciones de Somatic Experiencing®",
-            where: "São Paulo, Vitória, Belo Horizonte, Salvador, Brasilia y España",
+            title: "Instituto de Análise Bioenergética de São Paulo (IABSP)",
+            years: "2021 – actualidad",
+            lines: [
+              "Supervisora clínica.",
+              "Coordinadora de Educación Continua (Continuing Education).",
+              "Coordinadora de la Formación de Supervisores en Análisis Bioenergético.",
+            ],
           },
-          { title: "Actuación en formaciones profesionales en Brasil y en el exterior" },
+          {
+            title: "Universidade Federal do Rio de Janeiro (UFRJ)",
+            years: "2012–2025",
+            lines: [
+              "Supervisora clínica.",
+              "Cofundadora del programa de atención psicológica del Departamento de Farmacia.",
+              "Supervisión de profesionales y acompañamiento de casos clínicos.",
+            ],
+          },
+          {
+            title: "Universidade Santa Úrsula (USU)",
+            years: "2003–2008",
+            lines: [
+              "Profesora y supervisora de enseñanza de Psicología.",
+              "Orientadora de trabajos académicos.",
+              "Participación en tribunales de monografías.",
+            ],
+          },
+          {
+            title: "Somatic Experiencing® – Formación de profesionales",
+            lines: [
+              "Asistente en formaciones profesionales de Somatic Experiencing®.",
+              "Actuación en equipos de formación en São Paulo, Vitória, Belo Horizonte, Salvador y Brasilia.",
+              "Acompañamiento de prácticas experienciales e integración de los conocimientos teóricos con la práctica clínica.",
+            ],
+          },
+          {
+            title: "Supervisión clínica y formación profesional",
+            lines: [
+              "Supervisión clínica en Psicoanálisis y Análisis Bioenergético.",
+              "Docencia, charlas y actividades de formación profesional.",
+              "Formación de supervisores y acompañamiento del desarrollo clínico de terapeutas.",
+            ],
+          },
+          {
+            title: "Actuación internacional",
+            lines: [
+              "España – Barcelona: asistencia en formación de Somatic Experiencing®.",
+              "Perú – Lima: asistencia en formaciones de Somatic Experiencing® (programada para agosto de 2027).",
+            ],
+          },
         ] as TimelineItem[],
       },
     ],
   },
 
   faq: {
-    title: "Preguntas frecuentes",
-    intro: "Las dudas más comunes antes de la primera conversación.",
-    items: [
+    "title": "Preguntas frecuentes",
+    "intro": "Iniciar un proceso terapéutico puede despertar dudas. Aquí aclaro algunas cuestiones que pueden ayudarte a dar ese primer paso.",
+    "items": [
       {
-        q: "¿Cómo es la primera conversación?",
-        a: "Me escribes por WhatsApp y acordamos un horario. En la primera sesión conversamos sobre lo que te trajo y cómo la terapia puede ayudarte. No hay ningún compromiso de continuar.",
+        "q": "¿Cómo saber si la psicoterapia es indicada para mí?",
+        "a": [
+          "La psicoterapia es indicada tanto para quien atraviesa momentos de sufrimiento emocional, ansiedad, dificultades en las relaciones, pérdidas o transiciones importantes de la vida, como para quien desea ampliar el autoconocimiento y desarrollar una relación más sana consigo mismo y con los demás.",
+          "El sufrimiento psíquico no siempre se expresa mediante palabras o emociones claramente identificables. Muchas veces se manifiesta también en el cuerpo, con tensiones musculares, dolores recurrentes, alteraciones del sueño, cansancio persistente, dificultades respiratorias o molestias digestivas. Estos síntomas pueden estar relacionados con experiencias emocionales, situaciones de estrés y dificultades de autorregulación, sin que ello excluya la importancia de la evaluación médica."
+        ]
       },
       {
-        q: "¿La terapia puede ser online?",
-        a: "Sí. Atiendo por videollamada, con el mismo cuidado y confidencialidad del consultorio, en portugués y español. Basta un lugar reservado y una buena conexión.",
+        "q": "¿Cómo es la primera sesión?",
+        "a": [
+          "El primer encuentro es un espacio de escucha y acogida, en el que podemos conversar sobre lo que motivó tu búsqueda de psicoterapia, conocer un poco de tu historia y comprender tus necesidades en este momento de la vida.",
+          "Es también una oportunidad para conocer mi forma de trabajar, aclarar dudas y percibir cómo te sientes en ese encuentro. La construcción de un vínculo de confianza es parte fundamental del proceso terapéutico."
+        ]
       },
       {
-        q: "¿Cómo funcionan los horarios y los honorarios?",
-        a: "La atención es particular, previa cita. Para información sobre horarios, honorarios y formas de pago, comunícate por WhatsApp.",
+        "q": "¿Cómo funciona la integración entre el Psicoanálisis y los enfoques corporales?",
+        "a": [
+          "La psicoterapia corporal parte de la comprensión de que cuerpo y psiquismo son dimensiones inseparables de la experiencia humana. Nuestras historias, emociones y relaciones se expresan no solo mediante las palabras, sino también en la respiración, la postura, las tensiones musculares y las sensaciones corporales.",
+          "En mi práctica clínica integro la escucha psicoanalítica con los recursos del Análisis Bioenergético, la Biosíntesis y Somatic Experiencing®, ampliando las posibilidades de comprensión y elaboración de las experiencias emocionales.",
+          "Esta integración favorece el desarrollo de la conciencia corporal, de la capacidad de autorregulación y de una relación más espontánea, creativa y vital con la vida. Todo el trabajo respeta los límites, el ritmo y la singularidad de cada persona."
+        ]
       },
       {
-        q: "¿Qué es la psicoterapia corporal?",
-        a: "Es una psicoterapia que, además de la conversación, presta atención al cuerpo: respiración, tensiones, postura y sensaciones. Se incorpora según tu proceso, sin exigir habilidad física.",
+        "q": "¿Es posible hacer psicoterapia online?",
+        "a": [
+          "Sí. Además de la atención presencial en los consultorios de Leblon y Copacabana, atiendo online a personas que residen en Brasil y en el exterior, observadas las condiciones profesionales aplicables.",
+          "La atención online permite la continuidad del proceso terapéutico independientemente de la distancia geográfica, preservando la calidad de la escucha, el vínculo, la privacidad y el secreto profesional."
+        ]
       },
       {
-        q: "¿A quiénes atiendes?",
-        a: "Niños, adolescentes y adultos, en psicoterapia individual, en portugués o español. También realizo orientación a padres y acompaño cuestiones familiares y relacionales.",
+        "q": "¿A quién se dirige la atención?",
+        "a": [
+          "Mi trabajo clínico se dirige principalmente a jóvenes y adultos que atraviesan momentos de sufrimiento emocional, crisis, pérdidas, separaciones, conflictos familiares y de pareja, dificultades en las relaciones o transiciones importantes de la vida.",
+          "Atiendo también a personas que, aun sin vivir una crisis específica, desean profundizar el autoconocimiento, comprender sus patrones emocionales y relacionales, ampliar sus recursos internos y construir una vida más auténtica, ligera y vibrante.",
+          "La psicoterapia no necesita empezar solo cuando algo no va bien. Puede ser también un camino de maduración, crecimiento personal y ampliación de las posibilidades de vivir."
+        ]
       },
       {
-        q: "¿Haces supervisión clínica?",
-        a: "Sí. Superviso a psicólogos y terapeutas, en formación y en práctica, en Psicoanálisis y Análisis Bioenergético. Para coordinarlo, escríbeme por WhatsApp.",
+        "q": "¿Con qué frecuencia son las sesiones?",
+        "a": [
+          "En general, las sesiones son semanales, lo que favorece la continuidad del proceso terapéutico, la profundización de las cuestiones trabajadas y la construcción del vínculo.",
+          "La frecuencia, sin embargo, puede variar según las necesidades individuales, el momento de vida y las particularidades de cada proceso. Se define en conjunto, respetando la singularidad de cada persona y sus demandas clínicas."
+        ]
       },
-    ],
+      {
+        "q": "¿Cómo funcionan las citas y los honorarios?",
+        "a": [
+          "La atención es con cita previa, en horarios acordados individualmente. La frecuencia de las sesiones se define considerando las necesidades de cada persona y las particularidades de su proceso terapéutico.",
+          "La información sobre horarios disponibles, honorarios y formas de pago se ofrece en el contacto inicial, por WhatsApp."
+        ]
+      },
+      {
+        "q": "¿Ofreces supervisión clínica para profesionales?",
+        "a": [
+          "Sí. Realizo supervisión clínica individual para psicólogos y psicoterapeutas, tanto en formación como para profesionales con experiencia que desean profundizar y ampliar su práctica clínica.",
+          "Mi propuesta de supervisión integra la reflexión teórica, la comprensión de los procesos psíquicos y corporales, la discusión de casos clínicos y la atención a la relación terapéutica.",
+          "Busco ofrecer un espacio de diálogo, intercambio y desarrollo profesional que favorezca la construcción de un pensamiento clínico propio, consistente, sensible y creativo."
+        ]
+      }
+    ]
   },
 
   cta: {
-    title: "Un primer paso hacia ti mismo",
-    paragraphs: [
-      "Iniciar un proceso psicoterapéutico es abrir espacio para nuevas posibilidades de vivir, sentir y relacionarse.",
-      "Ponte en contacto para aclarar tus dudas y agendar tu primera sesión.",
+    "title": "Un primer paso hacia ti mismo",
+    "paragraphs": [
+      "Iniciar un proceso psicoterapéutico es abrir espacio para nuevas posibilidades de sentir, pensar, actuar y relacionarse.",
+      "Un camino de reconexión consigo mismo, de transformación y de construcción de una vida con más libertad, ligereza y vitalidad.",
+      "Ponte en contacto para aclarar tus dudas y agendar tu primera sesión."
     ],
-    places: "Atención presencial en Leblon y Copacabana, en Río de Janeiro, y online.",
+    "places": "Atención presencial en Leblon y Copacabana, en Río de Janeiro, y atención online."
   },
 
   emergency: {
-    title: "En caso de necesidad",
+    title: "En situaciones de urgencia",
     emotional: "Apoyo emocional: el CVV atiende las 24 horas por teléfono al 188, con llamada gratuita (en Brasil).",
     urgent: "Emergencias médicas o riesgo inmediato para la vida: llama al SAMU, 192 (en Brasil).",
   },
@@ -307,7 +402,6 @@ export const es: Content = {
     summaryLabel: "Resumen",
     whatsappFloat: "Escribir por WhatsApp",
     seeOnMap: "Ver en el mapa",
-    openMaps: "Abrir en Google Maps",
     mapOf: "Mapa del consultorio en",
     facadeAlt: "Fachada del edificio del consultorio en Leblon, Río de Janeiro",
     tabsOffices: "Consultorios",
@@ -316,5 +410,15 @@ export const es: Content = {
     placesLine: "Leblon · Copacabana · Online",
     whatsappWord: "WhatsApp",
     doctoraliaProfile: "Perfil en Doctoralia",
+    directions: "Cómo llegar",
+    showMap: "Ver mapa",
+    hideMap: "Ocultar mapa",
+    mapNotice: "El mapa lo carga Google, que puede usar cookies.",
+    details: "Ver detalles",
+    hideDetails: "Ocultar detalles",
+    contact: "Contacto",
+    instagram: "Instagram",
+    privacy: "Política de Privacidad",
+    backHome: "Volver al sitio",
   },
 };

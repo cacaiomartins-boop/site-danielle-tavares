@@ -10,4 +10,6 @@ export {
   X as CloseIcon,
   Globe as GlobeIcon,
   CaretDown as CaretDownIcon,
+  GraduationCap as GraduationIcon,
+  Medal as MedalIcon,
 } from "@phosphor-icons/react";
